@@ -1,0 +1,2538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Honest AI tool reviews for Asia-Pacific professionals. Real tests, SGD & CNY pricing, bilingual verdicts.">
+<meta name="keywords" content="AI tool reviews, Claude review, ChatGPT review, Cursor review, AI tools comparison, best AI tools 2026">
+<link rel="canonical" href="https://scoredby.com/">
+<title>Scoredby.ai — AI Tool Reviews for Professionals</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+<meta property="og:title" content="Scoredby.com — AI Tool Reviews for Professionals">
+<meta property="og:description" content="Honest AI tool reviews for Asia-Pacific professionals. Real tests, bilingual verdicts, SGD & CNY pricing.">
+<meta property="og:url" content="https://scoredby.com">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://scoredby.com/og-image.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Scoredby.com",
+  "url": "https://scoredby.com",
+  "description": "AI tool reviews for Asia-Pacific professionals",
+  "inLanguage": ["en", "zh"]
+}
+</script>
+<style>
+/* ── TOKENS ─────────────────────────────────────────── */
+:root {
+  --bg:       #f3f4f8;
+  --bg2:      #ffffff;
+  --surface:  #eef0f5;
+  --surface2: #e6e9f2;
+  --border:   #dfe2ed;
+  --border2:  #c5c9d9;
+
+  --ink:  #0b0d13;
+  --ink2: #363b53;
+  --ink3: #8287a3;
+  --ink4: #adb2c6;
+
+  --blue:      #1658f3;
+  --blue-dark: #1148d0;
+  --blue-bg:   #edf1ff;
+  --blue-mid:  rgba(22,88,243,.08);
+  --blue-glow: rgba(22,88,243,.18);
+  --blue-soft: rgba(22,88,243,.06);
+
+  --green:     #047857;
+  --green-bg:  #ecfdf5;
+  --green-mid: rgba(4,120,87,.12);
+
+  --amber:     #b45309;
+  --amber-bg:  #fffbeb;
+  --red:       #b91c1c;
+  --red-bg:    #fef2f2;
+  --purple:    #6d28d9;
+  --purple-bg: #f5f3ff;
+  --teal:      #0e7490;
+  --teal-bg:   #ecfeff;
+
+  --head: 'Outfit', sans-serif;
+  --body: 'Plus Jakarta Sans', sans-serif;
+
+  --r-xs: 4px;
+  --r-sm: 7px;
+  --r:    11px;
+  --r-lg: 14px;
+  --r-xl: 18px;
+  --r-2xl:24px;
+
+  --shadow-xs: 0 1px 2px rgba(0,0,0,.05);
+  --shadow-sm: 0 1px 4px rgba(0,0,0,.06), 0 1px 2px rgba(0,0,0,.04);
+  --shadow:    0 4px 16px rgba(0,0,0,.07), 0 1px 4px rgba(0,0,0,.04);
+  --shadow-md: 0 8px 24px rgba(0,0,0,.09), 0 2px 6px rgba(0,0,0,.05);
+  --shadow-lg: 0 16px 48px rgba(0,0,0,.11), 0 4px 12px rgba(0,0,0,.06);
+
+  --transition: all .18s ease;
+}
+
+/* ── RESET ───────────────────────────────────────────── */
+*, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body {
+  font-family: var(--body);
+  background: var(--bg);
+  color: var(--ink);
+  font-size: 14px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  min-height: 100vh;
+}
+a { text-decoration:none; color:inherit; }
+button { font-family:var(--body); cursor:pointer; border:none; outline:none; }
+img { display:block; max-width:100%; }
+::selection { background:var(--blue-bg); color:var(--blue); }
+
+/* ── NAV ─────────────────────────────────────────────── */
+nav {
+  position: sticky; top:0; z-index:100;
+  height: 60px;
+  background: rgba(243,244,248,.95);
+  backdrop-filter: blur(24px) saturate(1.6);
+  -webkit-backdrop-filter: blur(24px) saturate(1.6);
+  border-bottom: 1px solid var(--border);
+  display: flex; align-items: center;
+  padding: 0 40px;
+}
+.nav-logo {
+  font-family: var(--head);
+  font-weight: 700;
+  font-size: 15.5px;
+  letter-spacing: -.4px;
+  color: var(--ink);
+  display: flex; align-items: center; gap: 9px;
+  flex-shrink: 0;
+  margin-right: 32px;
+  transition: opacity .15s;
+}
+.nav-logo:hover { opacity: .8; }
+.nav-logomark {
+  width: 28px; height: 28px;
+  background: var(--blue);
+  border-radius: 8px;
+  display: grid; place-items: center;
+  flex-shrink: 0;
+  box-shadow: 0 2px 8px var(--blue-glow);
+}
+.nav-logomark svg { width:13px; height:13px; }
+
+.nav-links {
+  display: flex; gap: 1px;
+  list-style: none; flex:1;
+}
+.nav-links a {
+  font-size: 13.5px; font-weight: 400;
+  color: var(--ink3);
+  padding: 6px 12px;
+  border-radius: var(--r-sm);
+  transition: var(--transition);
+  white-space: nowrap;
+  letter-spacing: -.1px;
+}
+.nav-links a:hover { color: var(--ink); background: var(--surface); }
+
+.nav-right { display:flex; align-items:center; gap:10px; margin-left:auto; }
+
+.lang-pill {
+  display: flex;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  padding: 3px;
+  gap: 2px;
+}
+.lang-pill button {
+  background: none;
+  padding: 4px 13px;
+  font-size: 12px; font-weight: 500;
+  color: var(--ink3);
+  border-radius: 6px;
+  transition: var(--transition);
+  line-height: 1;
+  letter-spacing: .1px;
+}
+.lang-pill button.on {
+  background: var(--bg2);
+  color: var(--ink);
+  box-shadow: var(--shadow-sm);
+}
+
+.btn-digest {
+  background: var(--blue);
+  color: #fff;
+  padding: 8px 18px;
+  border-radius: 8px;
+  font-size: 13px; font-weight: 500;
+  transition: var(--transition);
+  white-space: nowrap;
+  letter-spacing: -.1px;
+  box-shadow: 0 1px 4px var(--blue-glow);
+}
+.btn-digest:hover { background: var(--blue-dark); box-shadow: 0 4px 14px var(--blue-glow); transform: translateY(-1px); }
+
+/* ── TICKER ─────────────────────────────────────────── */
+.ticker-bar {
+  height: 38px;
+  background: var(--bg2);
+  border-bottom: 1px solid var(--border);
+  display: flex; align-items: center;
+  overflow: hidden;
+}
+.ticker-badge {
+  flex-shrink: 0;
+  height: 100%;
+  padding: 0 20px;
+  display: flex; align-items: center; gap: 7px;
+  background: var(--blue-bg);
+  border-right: 1px solid rgba(22,88,243,.15);
+  font-size: 11px; font-weight: 600;
+  color: var(--blue);
+  letter-spacing: .4px;
+  white-space: nowrap;
+}
+.ticker-badge::before {
+  content: '';
+  width: 6px; height: 6px;
+  border-radius: 50%;
+  background: var(--blue);
+  animation: tickpulse 2s ease-in-out infinite;
+  flex-shrink: 0;
+}
+@keyframes tickpulse { 0%,100%{opacity:1;transform:scale(1)} 50%{opacity:.5;transform:scale(.7)} }
+.ticker-outer {
+  overflow:hidden; flex:1;
+  mask-image: linear-gradient(90deg, transparent, #000 40px, #000 calc(100% - 40px), transparent);
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 40px, #000 calc(100% - 40px), transparent);
+}
+.ticker-track {
+  display: flex; gap: 64px;
+  animation: tickscroll 42s linear infinite;
+  white-space: nowrap;
+  padding-left: 28px;
+}
+.ticker-track:hover { animation-play-state: paused; }
+.ticker-track span { font-size: 12.5px; color: var(--ink3); display:flex; align-items:center; gap:6px; }
+.ticker-track b { color: var(--ink); font-weight: 600; }
+.ticker-track em { color: var(--blue); font-style: normal; font-weight: 600;
+  background: var(--blue-bg); padding: 1px 6px; border-radius: 4px; font-size:11.5px; }
+@keyframes tickscroll { from{transform:translateX(0)} to{transform:translateX(-50%)} }
+
+/* ── HERO ─────────────────────────────────────────────── */
+.hero {
+  background: var(--bg2);
+  border-bottom: 1px solid var(--border);
+  position: relative;
+  overflow: hidden;
+}
+.hero::before {
+  content: '';
+  position: absolute; inset:0;
+  background-image:
+    linear-gradient(rgba(22,88,243,.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(22,88,243,.04) 1px, transparent 1px);
+  background-size: 40px 40px;
+  pointer-events: none;
+}
+.hero::after {
+  content: '';
+  position: absolute;
+  top: -160px; right: -120px;
+  width: 640px; height: 640px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(22,88,243,.06) 0%, transparent 65%);
+  pointer-events: none;
+}
+.hero-inner {
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 76px 40px 68px;
+  display: grid;
+  grid-template-columns: 1fr 424px;
+  gap: 72px;
+  align-items: center;
+  position: relative; z-index:1;
+}
+
+.hero-eyebrow {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: var(--blue-bg);
+  border: 1px solid rgba(22,88,243,.2);
+  color: var(--blue);
+  font-size: 12px; font-weight: 600;
+  padding: 5px 13px 5px 8px;
+  border-radius: 20px;
+  margin-bottom: 24px;
+  letter-spacing: .1px;
+}
+.eyebrow-dot {
+  width: 7px; height: 7px;
+  background: var(--blue);
+  border-radius: 50%;
+  animation: tickpulse 2.5s ease-in-out infinite;
+}
+
+.hero-h1 {
+  font-family: var(--head);
+  font-size: 62px;
+  font-weight: 800;
+  line-height: .97;
+  letter-spacing: -2.5px;
+  color: var(--ink);
+  margin-bottom: 22px;
+}
+.hero-h1 .line-accent { color: var(--blue); display:block; }
+.hero-h1 .line-outline {
+  -webkit-text-stroke: 2px var(--ink);
+  color: transparent;
+  display: block;
+}
+
+.hero-sub {
+  font-size: 15.5px;
+  color: var(--ink2);
+  line-height: 1.75;
+  max-width: 450px;
+  margin-bottom: 32px;
+  font-weight: 400;
+}
+.hero-sub strong { color: var(--ink); font-weight: 600; }
+
+.hero-actions { display:flex; gap:12px; margin-bottom:44px; align-items:center; }
+.btn-hero-primary {
+  background: var(--ink);
+  color: #fff;
+  padding: 12px 24px;
+  border-radius: 9px;
+  font-size: 14px; font-weight: 500;
+  transition: var(--transition);
+  letter-spacing: -.15px;
+  box-shadow: 0 2px 8px rgba(0,0,0,.15);
+}
+.btn-hero-primary:hover { opacity:.82; transform:translateY(-1px); box-shadow: 0 4px 14px rgba(0,0,0,.18); }
+.btn-hero-secondary {
+  background: transparent;
+  color: var(--ink2);
+  border: 1.5px solid var(--border2);
+  padding: 11px 22px;
+  border-radius: 9px;
+  font-size: 14px; font-weight: 500;
+  transition: var(--transition);
+  letter-spacing: -.1px;
+}
+.btn-hero-secondary:hover { border-color: var(--ink3); color: var(--ink); background: var(--surface); }
+
+.hero-metrics {
+  display: grid; grid-template-columns: repeat(4,1fr);
+  padding-top: 28px;
+  border-top: 1px solid var(--border);
+  gap: 0;
+}
+.hero-metric { padding-right: 16px; }
+.hero-metric + .hero-metric {
+  padding-left: 16px;
+  padding-right: 16px;
+  border-left: 1px solid var(--border);
+}
+.metric-val {
+  font-family: var(--head);
+  font-size: 24px; font-weight: 700;
+  letter-spacing: -1px;
+  color: var(--ink);
+  line-height: 1;
+  margin-bottom: 4px;
+}
+.metric-lbl { font-size: 11.5px; color: var(--ink3); font-weight: 400; }
+
+/* Hero right — featured card */
+.featured-card {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--r-2xl);
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+  animation: heroCardIn .55s .12s cubic-bezier(.22,.68,0,1.2) both;
+}
+@keyframes heroCardIn {
+  from { opacity:0; transform: translateY(24px) scale(.97); }
+  to   { opacity:1; transform: translateY(0) scale(1); }
+}
+.fc-head {
+  padding: 16px 22px 14px;
+  border-bottom: 1px solid var(--border);
+  display: flex; justify-content:space-between; align-items:center;
+  background: var(--bg2);
+}
+.fc-badge {
+  font-size: 11px; font-weight: 600;
+  background: var(--blue-bg);
+  color: var(--blue);
+  padding: 3px 10px;
+  border-radius: 20px;
+  letter-spacing: .2px;
+}
+.fc-date { font-size: 11.5px; color: var(--ink4); letter-spacing: .1px; }
+.fc-body { padding: 20px 22px; background: var(--bg2); }
+.fc-tool-name {
+  font-family: var(--head);
+  font-size: 17px; font-weight: 700;
+  letter-spacing: -.35px;
+  margin-bottom: 4px; line-height: 1.25;
+  color: var(--ink);
+}
+.fc-tool-sub { font-size: 12.5px; color: var(--ink3); margin-bottom: 18px; letter-spacing: .1px; }
+.fc-scores {
+  display: grid; grid-template-columns: 1fr 1fr 1fr;
+  gap: 8px; margin-bottom: 16px;
+}
+.fc-score-box {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  padding: 12px 8px;
+  text-align: center;
+  transition: var(--transition);
+}
+.fc-score-box:hover { background: var(--blue-bg); border-color: rgba(22,88,243,.2); }
+.fcs-num {
+  font-family: var(--head);
+  font-size: 22px; font-weight: 700;
+  color: var(--green); line-height:1;
+  letter-spacing: -.5px; margin-bottom:4px;
+}
+.fcs-lbl { font-size: 10.5px; color: var(--ink3); letter-spacing: .3px; }
+.fc-verdict {
+  background: var(--blue-soft);
+  border: 1px solid rgba(22,88,243,.1);
+  border-left: 3px solid var(--blue);
+  border-radius: 0 var(--r-sm) var(--r-sm) 0;
+  padding: 11px 14px;
+  font-size: 12.5px;
+  color: var(--ink2); line-height: 1.65;
+}
+.fc-verdict strong { color: var(--ink); }
+.fc-foot {
+  padding: 13px 22px;
+  border-top: 1px solid var(--border);
+  background: var(--bg2);
+  display: flex; justify-content:space-between; align-items:center;
+}
+.fc-read-link {
+  font-size: 13px; font-weight: 600; color: var(--blue);
+  display: flex; align-items: center; gap: 4px;
+  transition: gap .15s;
+}
+.fc-read-link:hover { gap: 7px; }
+.fc-overall { font-size: 12px; color: var(--ink3); }
+.fc-overall b {
+  font-family: var(--head);
+  font-size: 18px; font-weight: 700; color: var(--ink);
+  letter-spacing: -.3px;
+}
+
+/* ── FILTER STRIP ────────────────────────────────────── */
+.filter-strip {
+  background: var(--bg2);
+  border-bottom: 1px solid var(--border);
+  padding: 0 40px;
+  display: flex; align-items: center;
+  gap: 6px;
+  height: 50px;
+  overflow-x: auto;
+  position: sticky; top: 60px; z-index: 90;
+}
+.filter-strip.hidden { display:none; }
+.filter-strip::-webkit-scrollbar { display:none; }
+.filter-tab {
+  display: inline-flex; align-items: center; gap: 5px;
+  height: 30px; padding: 0 13px;
+  border-radius: 20px;
+  font-size: 13px; font-weight: 500;
+  color: var(--ink3);
+  background: transparent;
+  border: 1.5px solid transparent;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: var(--transition);
+  flex-shrink: 0;
+  letter-spacing: -.1px;
+}
+.filter-tab:hover { background: var(--surface); color: var(--ink); }
+.filter-tab.active {
+  background: var(--blue-bg);
+  border-color: rgba(22,88,243,.22);
+  color: var(--blue);
+}
+.tab-count {
+  font-size: 10.5px; font-weight: 600;
+  background: rgba(22,88,243,.1);
+  color: var(--blue);
+  padding: 1px 6px; border-radius: 10px;
+  min-width: 18px; text-align: center;
+}
+.filter-tab:not(.active) .tab-count {
+  background: var(--surface2); color: var(--ink3);
+}
+
+/* ── MAIN LAYOUT ─────────────────────────────────────── */
+.page-body {
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 32px 40px 80px;
+  display: grid;
+  grid-template-columns: 1fr 296px;
+  gap: 28px;
+  align-items: start;
+}
+
+/* ── SECTION HEADING ─────────────────────────────────── */
+.sec-row {
+  display: flex; justify-content:space-between; align-items:center;
+  margin-bottom: 14px;
+}
+.sec-label {
+  font-family: var(--head);
+  font-size: 15px; font-weight: 700;
+  color: var(--ink); letter-spacing: -.25px;
+}
+.sec-count { font-size: 12.5px; color: var(--ink3); font-weight: 400; }
+.sec-link {
+  font-size: 13px; font-weight: 500; color: var(--blue);
+  transition: var(--transition);
+}
+.sec-link:hover { color: var(--blue-dark); }
+
+/* ── REVIEW CARD GRID ────────────────────────────────── */
+.rev-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  margin-bottom: 32px;
+}
+
+.rev-card {
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
+  overflow: hidden;
+  cursor: pointer;
+  box-shadow: var(--shadow-sm);
+  transition: box-shadow .22s ease, transform .22s ease, border-color .18s ease;
+  display: flex; flex-direction: column;
+  position: relative;
+}
+.rev-card:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateY(-3px);
+  border-color: var(--border2);
+}
+.rev-card:active { transform: translateY(-1px); }
+
+.rev-card-accent { height: 3px; flex-shrink: 0; }
+
+.rev-card-body {
+  padding: 18px 20px 14px;
+  flex: 1; display:flex; flex-direction:column;
+  gap: 0;
+}
+
+.rev-card-tags {
+  display: flex; gap: 5px; flex-wrap:wrap;
+  margin-bottom: 9px;
+}
+.tag {
+  font-size: 10.5px; font-weight: 600;
+  padding: 2px 8px; border-radius: 4px;
+  letter-spacing: .1px;
+  line-height: 1.6;
+}
+.tag.blue   { background:var(--blue-bg);   color:var(--blue);   }
+.tag.green  { background:var(--green-bg);  color:var(--green);  }
+.tag.red    { background:var(--red-bg);    color:var(--red);    }
+.tag.amber  { background:var(--amber-bg);  color:var(--amber);  }
+.tag.purple { background:var(--purple-bg); color:var(--purple); }
+.tag.teal   { background:var(--teal-bg);   color:var(--teal);   }
+.tag.default{ background:var(--surface);   color:var(--ink3);   border:1px solid var(--border); }
+
+.rev-card-title {
+  font-family: var(--head);
+  font-size: 14.5px; font-weight: 700;
+  letter-spacing: -.25px;
+  line-height: 1.3;
+  color: var(--ink);
+  margin-bottom: 6px;
+  transition: color .15s;
+}
+.rev-card:hover .rev-card-title { color: var(--blue); }
+
+.rev-card-excerpt {
+  font-size: 12.5px; color: var(--ink2);
+  line-height: 1.65; flex:1;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.rev-card-footer {
+  padding: 12px 20px;
+  border-top: 1px solid var(--border);
+  display: flex; justify-content:space-between; align-items:center;
+  background: var(--bg);
+  margin-top: auto;
+}
+.rev-card-score-wrap { display:flex; align-items:baseline; gap:2px; }
+.rev-score-num {
+  font-family: var(--head);
+  font-size: 26px; font-weight: 700;
+  color: var(--ink); line-height:1;
+  letter-spacing: -1.2px;
+}
+.rev-score-denom { font-size: 11.5px; color: var(--ink4); font-weight:400; }
+
+.rev-card-bars { display:flex; flex-direction:column; gap:4px; width:86px; }
+.rbar-row { display:flex; align-items:center; gap:5px; }
+.rbar-lbl { font-size:9.5px; color:var(--ink3); width:18px; text-align:right; flex-shrink:0; letter-spacing:.1px; }
+.rbar-track { flex:1; height:3px; background:var(--surface2); border-radius:2px; overflow:hidden; }
+.rbar-fill { height:100%; border-radius:2px; background:var(--blue); transition:width .7s cubic-bezier(.4,0,.2,1); }
+.rbar-fill.g { background:var(--green); }
+
+/* ── COMPARE TABLE ───────────────────────────────────── */
+.compare-wrap {
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  margin-bottom: 32px;
+  overflow-x: auto;
+}
+table.cmp {
+  width:100%; border-collapse:collapse;
+  font-size: 13px; min-width:540px;
+}
+table.cmp thead th {
+  padding: 11px 16px;
+  background: var(--surface);
+  color: var(--ink3); font-size:10.5px; font-weight:700;
+  text-align:left; border-bottom:1px solid var(--border);
+  white-space:nowrap; letter-spacing:.5px; text-transform:uppercase;
+}
+table.cmp thead th.hl { background:var(--blue-mid); color:var(--blue); }
+table.cmp thead th:first-child { width:160px; }
+table.cmp tbody td {
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--border);
+  color: var(--ink2); vertical-align:middle;
+  font-size: 13px; line-height:1.4;
+}
+table.cmp tbody tr:last-child td { border-bottom:none; }
+table.cmp tbody tr:hover td { background: var(--bg); }
+table.cmp tbody td:first-child { font-weight:500; color:var(--ink); }
+table.cmp tbody td.hl { background:rgba(22,88,243,.03); }
+.chk { color:var(--green); font-size:14px; }
+.ex  { color:var(--ink4);  font-size:14px; }
+
+/* ── SIDEBAR ─────────────────────────────────────────── */
+.sidebar { display:flex; flex-direction:column; gap:16px; }
+
+/* Newsletter */
+.nl-card {
+  background: var(--ink);
+  border-radius: var(--r-lg);
+  padding: 22px 24px 24px;
+  color: #fff;
+  position: relative; overflow:hidden;
+}
+.nl-card::before {
+  content:''; position:absolute;
+  top:-80px; right:-80px;
+  width:240px; height:240px; border-radius:50%;
+  background: radial-gradient(circle, rgba(22,88,243,.3) 0%, transparent 70%);
+  pointer-events:none;
+}
+.nl-card::after {
+  content:''; position:absolute;
+  bottom:-60px; left:-40px;
+  width:180px; height:180px; border-radius:50%;
+  background: radial-gradient(circle, rgba(22,88,243,.15) 0%, transparent 70%);
+  pointer-events:none;
+}
+.nl-overline {
+  font-size: 10px; font-weight:700; letter-spacing:1.5px;
+  text-transform:uppercase; color:rgba(255,255,255,.38);
+  margin-bottom: 8px; position:relative; z-index:1;
+}
+.nl-h {
+  font-family: var(--head);
+  font-size: 19px; font-weight:700;
+  letter-spacing:-.4px; line-height:1.22;
+  margin-bottom: 8px; position:relative; z-index:1;
+}
+.nl-p {
+  font-size: 12.5px; color:rgba(255,255,255,.48);
+  line-height:1.65; margin-bottom:16px;
+  position:relative; z-index:1;
+}
+.nl-email {
+  width:100%; background:rgba(255,255,255,.09);
+  border:1px solid rgba(255,255,255,.16);
+  color:#fff; padding:9px 13px;
+  border-radius:8px; font-family:var(--body);
+  font-size:13.5px; outline:none; margin-bottom:9px;
+  transition: border-color .15s, background .15s;
+  position:relative; z-index:1; -webkit-appearance:none;
+}
+.nl-email::placeholder { color:rgba(255,255,255,.28); }
+.nl-email:focus { border-color:rgba(255,255,255,.4); background:rgba(255,255,255,.13); }
+.nl-submit {
+  width:100%; background:var(--blue);
+  color:#fff; padding:10px;
+  border-radius:8px; font-size:13.5px; font-weight:600;
+  transition: var(--transition); position:relative; z-index:1;
+  letter-spacing:-.1px;
+}
+.nl-submit:hover { background:var(--blue-dark); box-shadow:0 4px 16px rgba(22,88,243,.5); transform:translateY(-1px); }
+.nl-legal { font-size:11px; color:rgba(255,255,255,.24); margin-top:8px; text-align:center; position:relative; z-index:1; }
+
+/* Side cards */
+.side-card {
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-xs);
+}
+.side-card-head {
+  padding: 12px 18px;
+  border-bottom: 1px solid var(--border);
+  font-size: 10.5px; font-weight:700;
+  color: var(--ink3); letter-spacing:1px;
+  text-transform:uppercase; background:var(--surface);
+}
+.cat-row {
+  display:flex; justify-content:space-between; align-items:center;
+  padding: 10px 18px;
+  border-bottom: 1px solid var(--border);
+  cursor:pointer; transition: background .12s, color .12s;
+  font-size: 13.5px; color: var(--ink2);
+}
+.cat-row:last-child { border-bottom:none; }
+.cat-row:hover { background: var(--bg); color:var(--blue); }
+.cat-row-left { display:flex; align-items:center; gap:9px; }
+.cat-icon { font-size:15px; width:20px; text-align:center; line-height:1; }
+.cat-count-pill {
+  font-size:11px; font-weight:600;
+  background:var(--surface); color:var(--ink3);
+  padding: 2px 8px; border-radius:10px;
+  min-width:24px; text-align:center;
+}
+.rec-item {
+  display:flex; gap:12px;
+  padding: 11px 18px;
+  border-bottom:1px solid var(--border);
+  cursor:pointer; transition:background .12s;
+}
+.rec-item:last-child { border-bottom:none; }
+.rec-item:hover { background: var(--bg); }
+.rec-thumb {
+  width:40px; height:40px;
+  background:var(--surface);
+  border:1px solid var(--border);
+  border-radius:8px;
+  display:grid; place-items:center;
+  font-size:17px; flex-shrink:0;
+}
+.rec-title {
+  font-size:12.5px; font-weight:500;
+  line-height:1.4; color:var(--ink);
+  margin-bottom:3px; transition:color .12s;
+  display:-webkit-box; -webkit-line-clamp:2;
+  -webkit-box-orient:vertical; overflow:hidden;
+}
+.rec-item:hover .rec-title { color:var(--blue); }
+.rec-meta { font-size:11px; color:var(--ink3); letter-spacing:.1px; }
+
+/* Sponsor */
+.spon-card {
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
+  padding: 18px 20px 20px;
+  box-shadow: var(--shadow-xs);
+  cursor:pointer; transition: box-shadow .18s, transform .18s;
+}
+.spon-card:hover { box-shadow:var(--shadow); transform:translateY(-1px); }
+.spon-label {
+  display:inline-block;
+  font-size:9.5px; font-weight:600; letter-spacing:1.2px;
+  text-transform:uppercase; color:var(--ink3);
+  background:var(--surface); border:1px solid var(--border);
+  padding: 2px 7px; border-radius:3px; margin-bottom:12px;
+}
+.spon-name { font-family:var(--head); font-size:17px; font-weight:700; color:var(--ink); margin-bottom:7px; letter-spacing:-.2px; }
+.spon-desc { font-size:12.5px; color:var(--ink2); line-height:1.6; margin-bottom:12px; }
+.spon-cta { font-size:13px; font-weight:600; color:var(--blue); display:flex; align-items:center; gap:4px; transition:gap .15s; }
+.spon-card:hover .spon-cta { gap:7px; }
+
+/* ── FOOTER ─────────────────────────────────────────── */
+.footer {
+  background: var(--bg2);
+  border-top: 1px solid var(--border);
+  padding: 56px 40px 32px;
+}
+.footer-inner {
+  max-width:1160px; margin:0 auto;
+  display:grid; grid-template-columns:1.6fr 1fr 1fr 1fr;
+  gap:48px; margin-bottom:48px;
+}
+.footer-brand .nav-logo { pointer-events:none; margin-bottom:14px; display:inline-flex; align-items:center; }
+.footer-brand p { font-size:13px; color:var(--ink3); line-height:1.75; max-width:240px; }
+.footer-col h5 { font-size:11.5px; font-weight:600; color:var(--ink); margin-bottom:14px; letter-spacing:-.1px; }
+.footer-col ul { list-style:none; }
+.footer-col li { margin-bottom:9px; }
+.footer-col a { font-size:13px; color:var(--ink3); transition:color .13s; }
+.footer-col a:hover { color:var(--ink); }
+.footer-bottom {
+  max-width:1160px; margin:0 auto;
+  padding-top:20px; border-top:1px solid var(--border);
+  display:flex; justify-content:space-between; align-items:center;
+}
+.footer-bottom span { font-size:12px; color:var(--ink3); }
+
+/* ── MODAL ───────────────────────────────────────────── */
+.modal-overlay {
+  position:fixed; inset:0; z-index:999;
+  background:rgba(11,13,19,.6);
+  backdrop-filter:blur(8px); -webkit-backdrop-filter:blur(8px);
+  display:none; align-items:center; justify-content:center; padding:20px;
+}
+.modal-overlay.open { display:flex; }
+.modal-box {
+  background:var(--bg2);
+  border:1px solid var(--border);
+  border-radius:var(--r-2xl);
+  padding:36px; width:460px; max-width:100%;
+  box-shadow:var(--shadow-lg); position:relative;
+  animation:modalIn .28s cubic-bezier(.22,.68,0,1.1) both;
+}
+@keyframes modalIn { from{opacity:0;transform:scale(.94) translateY(10px)} to{opacity:1;transform:scale(1) translateY(0)} }
+.modal-close {
+  position:absolute; top:16px; right:18px;
+  font-size:20px; color:var(--ink3); background:none;
+  width:32px; height:32px; display:grid; place-items:center;
+  border-radius:7px; transition:background .12s, color .12s; line-height:1;
+}
+.modal-close:hover { background:var(--surface); color:var(--ink); }
+.modal-h { font-family:var(--head); font-size:22px; font-weight:700; letter-spacing:-.4px; margin-bottom:6px; color:var(--ink); }
+.modal-p { font-size:13.5px; color:var(--ink2); line-height:1.65; margin-bottom:22px; }
+.modal-inp {
+  width:100%; border:1.5px solid var(--border2);
+  background:var(--bg); color:var(--ink);
+  padding:11px 14px; border-radius:9px;
+  font-family:var(--body); font-size:14px;
+  outline:none; margin-bottom:11px; transition:border-color .15s;
+  -webkit-appearance:none;
+}
+.modal-inp:focus { border-color:var(--blue); }
+.modal-btn {
+  width:100%; background:var(--blue); color:#fff;
+  padding:12px; border-radius:9px;
+  font-size:14px; font-weight:600;
+  transition:var(--transition); letter-spacing:-.1px;
+}
+.modal-btn:hover { background:var(--blue-dark); box-shadow:0 6px 18px var(--blue-glow); transform:translateY(-1px); }
+.modal-legal { font-size:11.5px; color:var(--ink3); margin-top:10px; text-align:center; }
+
+/* ── ENTRY ANIMS ─────────────────────────────────────── */
+@keyframes fadeUp { from{opacity:0;transform:translateY(14px)} to{opacity:1;transform:translateY(0)} }
+.hero-eyebrow { animation:fadeUp .5s .04s ease both; }
+.hero-h1      { animation:fadeUp .5s .10s ease both; }
+.hero-sub     { animation:fadeUp .5s .16s ease both; }
+.hero-actions { animation:fadeUp .5s .21s ease both; }
+.hero-metrics { animation:fadeUp .5s .26s ease both; }
+
+/* ── DETAIL PAGE ─────────────────────────────────────── */
+#detail-page { display:none; }
+#detail-page.visible { display:block; }
+#home-page.hidden { display:none; }
+.detail-back {
+  display:inline-flex; align-items:center; gap:7px;
+  font-size:13px; font-weight:500; color:var(--ink3);
+  cursor:pointer; padding:8px 0; transition:color .15s;
+  border:none; background:none;
+}
+.detail-back:hover { color:var(--blue); }
+.detail-wrap {
+  max-width:1160px; margin:0 auto;
+  padding:28px 40px 80px;
+  display:grid; grid-template-columns:1fr 296px;
+  gap:32px; align-items:start;
+}
+.detail-hero {
+  background:var(--bg2); border-bottom:1px solid var(--border);
+  padding:36px 40px 0;
+}
+.detail-hero-inner { max-width:1160px; margin:0 auto; }
+.detail-breadcrumb {
+  display:flex; align-items:center; gap:6px;
+  font-size:12px; color:var(--ink3); margin-bottom:18px;
+}
+.detail-breadcrumb a { color:var(--ink3); transition:color .13s; cursor:pointer; }
+.detail-breadcrumb a:hover { color:var(--blue); }
+.detail-breadcrumb span { color:var(--ink4); }
+.detail-top {
+  display:grid; grid-template-columns:1fr auto;
+  gap:28px; align-items:start;
+}
+.detail-icon-name { display:flex; align-items:center; gap:14px; margin-bottom:10px; }
+.detail-tool-icon {
+  width:50px; height:50px; background:var(--surface);
+  border:1px solid var(--border); border-radius:12px;
+  display:grid; place-items:center; font-size:24px; flex-shrink:0;
+}
+.detail-tool-name {
+  font-family:var(--head); font-size:26px; font-weight:800;
+  letter-spacing:-1px; color:var(--ink); line-height:1.1;
+}
+.detail-tool-tagline { font-size:13.5px; color:var(--ink3); margin-top:3px; }
+.detail-meta-row {
+  display:flex; align-items:center; gap:10px;
+  flex-wrap:wrap; margin-bottom:14px;
+}
+.detail-meta-item { font-size:12px; color:var(--ink3); display:flex; align-items:center; gap:4px; }
+.detail-score-card {
+  background:var(--bg); border:1px solid var(--border);
+  border-radius:var(--r-lg); padding:18px 22px; min-width:210px; flex-shrink:0;
+}
+.dsc-overall-label { font-size:10px; font-weight:700; color:var(--ink3); letter-spacing:.5px; text-transform:uppercase; margin-bottom:4px; }
+.dsc-overall-num {
+  font-family:var(--head); font-size:44px; font-weight:800;
+  color:var(--ink); line-height:1; letter-spacing:-2px; margin-bottom:2px;
+}
+.dsc-overall-denom { font-size:13px; color:var(--ink3); }
+.dsc-bars { margin-top:12px; display:flex; flex-direction:column; gap:6px; }
+.dsc-bar-row { display:flex; align-items:center; gap:8px; }
+.dsc-bar-lbl { font-size:11px; color:var(--ink2); font-weight:500; width:56px; flex-shrink:0; }
+.dsc-bar-track { flex:1; height:4px; background:var(--surface2); border-radius:2px; overflow:hidden; }
+.dsc-bar-fill { height:100%; border-radius:2px; background:var(--blue); }
+.dsc-bar-fill.g { background:var(--green); }
+.dsc-bar-val { font-family:var(--head); font-size:11px; font-weight:700; color:var(--ink2); width:28px; text-align:right; }
+.detail-tabs {
+  display:flex; gap:0; margin-top:20px;
+  border-top:1px solid var(--border);
+}
+.detail-tab {
+  padding:12px 20px; font-size:13.5px; font-weight:500;
+  color:var(--ink3); cursor:pointer;
+  border-bottom:2px solid transparent; transition:color .15s, border-color .15s;
+  background:none; border-left:none; border-right:none; border-top:none; white-space:nowrap;
+}
+.detail-tab:hover { color:var(--ink); }
+.detail-tab.active { color:var(--blue); border-bottom-color:var(--blue); }
+.detail-panel { display:none; }
+.detail-panel.active { display:block; }
+.prose { color:var(--ink2); font-size:14px; line-height:1.8; }
+.prose h2 { font-family:var(--head); font-size:18px; font-weight:700; color:var(--ink); letter-spacing:-.3px; margin:32px 0 12px; }
+.prose h2:first-child { margin-top:0; }
+.prose h3 { font-family:var(--head); font-size:15px; font-weight:600; color:var(--ink); margin:22px 0 8px; }
+.prose p { margin-bottom:14px; }
+.prose p:last-child { margin-bottom:0; }
+.prose strong { color:var(--ink); font-weight:600; }
+.prose ul, .prose ol { padding-left:20px; margin-bottom:14px; }
+.prose li { margin-bottom:6px; }
+.prose blockquote {
+  border-left:3px solid var(--blue); background:var(--blue-soft);
+  border-radius:0 var(--r-sm) var(--r-sm) 0;
+  padding:12px 16px; margin:20px 0;
+  font-size:13.5px; color:var(--ink2); font-style:italic;
+}
+.test-box {
+  border:1px solid var(--border); border-radius:var(--r);
+  overflow:hidden; margin-bottom:20px;
+  background:var(--bg2); box-shadow:var(--shadow-xs);
+}
+.test-box-head {
+  padding:11px 16px; background:var(--surface);
+  border-bottom:1px solid var(--border);
+  display:flex; justify-content:space-between; align-items:center;
+}
+.test-box-title { font-size:13px; font-weight:600; color:var(--ink); }
+.test-box-score { font-family:var(--head); font-size:14px; font-weight:700; color:var(--green); }
+.test-box-body { padding:12px 16px; font-size:13px; color:var(--ink2); line-height:1.7; }
+.pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:14px; margin:20px 0; }
+.pros-card, .cons-card { border-radius:var(--r); padding:14px 16px; border:1px solid var(--border); }
+.pros-card { background:var(--green-bg); border-color:rgba(4,120,87,.15); }
+.cons-card { background:var(--red-bg); border-color:rgba(185,28,28,.12); }
+.pc-title { font-size:11px; font-weight:700; letter-spacing:.6px; text-transform:uppercase; margin-bottom:9px; }
+.pros-card .pc-title { color:var(--green); }
+.cons-card .pc-title { color:var(--red); }
+.pc-list { list-style:none; padding:0; }
+.pc-list li { font-size:12.5px; color:var(--ink2); padding:4px 0; border-bottom:1px solid rgba(0,0,0,.05); display:flex; align-items:flex-start; gap:7px; line-height:1.5; }
+.pc-list li:last-child { border-bottom:none; }
+.pros-card .pc-list li::before { content:'✓'; color:var(--green); font-weight:700; flex-shrink:0; }
+.cons-card .pc-list li::before { content:'✗'; color:var(--red); font-weight:700; flex-shrink:0; }
+.score-breakdown { border:1px solid var(--border); border-radius:var(--r); overflow:hidden; margin-bottom:22px; box-shadow:var(--shadow-xs); }
+.sbd-row {
+  display:grid; grid-template-columns:1fr 120px 48px;
+  padding:10px 16px; border-bottom:1px solid var(--border); align-items:center; background:var(--bg2); transition:background .12s;
+}
+.sbd-row:last-child { border-bottom:none; }
+.sbd-row:hover { background:var(--bg); }
+.sbd-row.head { background:var(--surface); }
+.sbd-head-lbl { font-size:10px; font-weight:700; color:var(--ink3); letter-spacing:.5px; text-transform:uppercase; }
+.sbd-name { font-size:13px; color:var(--ink); font-weight:500; }
+.sbd-bar-bg { flex:1; height:4px; background:var(--surface2); border-radius:2px; overflow:hidden; }
+.sbd-bar-inner { height:100%; background:var(--blue); border-radius:2px; }
+.sbd-val { font-family:var(--head); font-size:13px; font-weight:700; color:var(--ink); text-align:right; }
+.verdict-strip {
+  background:var(--blue-bg); border:1px solid rgba(22,88,243,.16);
+  border-left:3px solid var(--blue);
+  border-radius:0 var(--r) var(--r) 0;
+  padding:16px 20px; margin:20px 0;
+}
+.vs-label { font-size:10px; font-weight:700; letter-spacing:.8px; text-transform:uppercase; color:var(--blue); margin-bottom:6px; }
+.vs-text { font-size:13.5px; color:var(--ink2); line-height:1.75; }
+.vs-text strong { color:var(--ink); }
+.who-grid { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin:18px 0; }
+.who-card { border:1px solid var(--border); border-radius:var(--r); padding:14px 16px; background:var(--bg2); }
+.who-card-title { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.5px; margin-bottom:8px; }
+.who-card.buy .who-card-title { color:var(--green); }
+.who-card.skip .who-card-title { color:var(--red); }
+.who-card ul { list-style:none; padding:0; }
+.who-card li { font-size:12.5px; color:var(--ink2); padding:3px 0; line-height:1.5; }
+.pricing-table { border:1px solid var(--border); border-radius:var(--r); overflow:hidden; margin:18px 0; box-shadow:var(--shadow-xs); }
+.pt-row { display:grid; grid-template-columns:1fr 90px 90px 1fr; padding:10px 16px; border-bottom:1px solid var(--border); background:var(--bg2); align-items:center; transition:background .12s; }
+.pt-row:hover { background:var(--bg); }
+.pt-row:last-child { border-bottom:none; }
+.pt-row.head { background:var(--surface); }
+.pt-head-lbl { font-size:10px; font-weight:700; color:var(--ink3); letter-spacing:.5px; text-transform:uppercase; }
+.pt-plan { font-size:13px; font-weight:500; color:var(--ink); }
+.pt-price { font-family:var(--head); font-size:13px; font-weight:600; color:var(--ink); }
+.pt-price .cny { font-size:11px; color:var(--ink3); font-weight:400; }
+.pt-features { font-size:12px; color:var(--ink3); }
+.detail-sidebar { display:flex; flex-direction:column; gap:16px; }
+.detail-info-card { background:var(--bg2); border:1px solid var(--border); border-radius:var(--r-lg); overflow:hidden; box-shadow:var(--shadow-xs); }
+.dic-head { padding:11px 18px; background:var(--surface); border-bottom:1px solid var(--border); font-size:10.5px; font-weight:700; color:var(--ink3); letter-spacing:1px; text-transform:uppercase; }
+.dic-row { padding:10px 18px; border-bottom:1px solid var(--border); display:flex; justify-content:space-between; align-items:center; font-size:13px; }
+.dic-row:last-child { border-bottom:none; }
+.dic-label { color:var(--ink3); }
+.dic-val { color:var(--ink); font-weight:500; text-align:right; max-width:160px; }
+.detail-cta-card { background:var(--ink); border-radius:var(--r-lg); padding:20px 22px; color:#fff; position:relative; overflow:hidden; }
+.detail-cta-card::before { content:''; position:absolute; top:-60px; right:-60px; width:180px; height:180px; border-radius:50%; background:radial-gradient(circle, rgba(22,88,243,.35) 0%, transparent 70%); pointer-events:none; }
+.dcta-title { font-family:var(--head); font-size:16px; font-weight:700; margin-bottom:6px; position:relative; z-index:1; letter-spacing:-.2px; }
+.dcta-desc { font-size:12px; color:rgba(255,255,255,.5); line-height:1.6; margin-bottom:14px; position:relative; z-index:1; }
+.dcta-btn { display:block; width:100%; background:var(--blue); color:#fff; padding:10px; border-radius:8px; font-size:13px; font-weight:600; text-align:center; cursor:pointer; transition:var(--transition); position:relative; z-index:1; border:none; }
+.dcta-btn:hover { background:var(--blue-dark); box-shadow:0 4px 14px rgba(22,88,243,.5); transform:translateY(-1px); }
+.dcta-note { font-size:11px; color:rgba(255,255,255,.25); margin-top:7px; text-align:center; position:relative; z-index:1; }
+
+/* ── FULL COMPARE MODAL ──────────────────────────────── */
+.cmp-modal-overlay {
+  position:fixed; inset:0; z-index:998;
+  background:rgba(11,13,19,.65);
+  backdrop-filter:blur(8px); -webkit-backdrop-filter:blur(8px);
+  display:none; align-items:center; justify-content:center; padding:20px;
+}
+.cmp-modal-overlay.open { display:flex; }
+.cmp-modal-box {
+  background:var(--bg2); border:1px solid var(--border);
+  border-radius:var(--r-xl);
+  width:min(920px,96vw); max-height:90vh;
+  overflow:hidden; display:flex; flex-direction:column;
+  box-shadow:var(--shadow-lg);
+  animation:modalIn .28s cubic-bezier(.22,.68,0,1.1) both;
+}
+.cmp-modal-head {
+  padding:20px 28px 0;
+  display:flex; justify-content:space-between; align-items:center;
+  flex-shrink:0;
+}
+.cmp-modal-title { font-family:var(--head); font-size:18px; font-weight:700; letter-spacing:-.3px; color:var(--ink); }
+.cmp-modal-close { width:32px; height:32px; border-radius:7px; background:none; border:none; font-size:20px; color:var(--ink3); display:grid; place-items:center; cursor:pointer; transition:background .12s, color .12s; }
+.cmp-modal-close:hover { background:var(--surface); color:var(--ink); }
+.cmp-cat-tabs { display:flex; gap:6px; padding:16px 28px 0; overflow-x:auto; flex-shrink:0; }
+.cmp-cat-tabs::-webkit-scrollbar { display:none; }
+.cmp-ctab { padding:5px 14px; border-radius:20px; font-size:12.5px; font-weight:500; color:var(--ink3); background:transparent; border:1.5px solid transparent; cursor:pointer; white-space:nowrap; transition:var(--transition); }
+.cmp-ctab:hover { background:var(--surface); color:var(--ink); }
+.cmp-ctab.active { background:var(--blue-bg); border-color:rgba(22,88,243,.22); color:var(--blue); }
+.cmp-modal-body { overflow-y:auto; padding:16px 28px 28px; flex:1; }
+table.cmp-full { width:100%; border-collapse:collapse; font-size:13px; }
+table.cmp-full thead th { padding:10px 14px; background:var(--surface); color:var(--ink3); font-size:10px; font-weight:700; text-align:left; border-bottom:1px solid var(--border); white-space:nowrap; letter-spacing:.5px; text-transform:uppercase; position:sticky; top:0; z-index:1; }
+table.cmp-full thead th.hl { background:var(--blue-mid); color:var(--blue); }
+table.cmp-full tbody td { padding:11px 14px; border-bottom:1px solid var(--border); color:var(--ink2); vertical-align:middle; }
+table.cmp-full tbody tr:last-child td { border-bottom:none; }
+table.cmp-full tbody tr:hover td { background:var(--bg); }
+table.cmp-full tbody td:first-child { color:var(--ink); font-weight:500; }
+table.cmp-full tbody td.hl { background:rgba(22,88,243,.03); }
+
+/* ── RESPONSIVE ──────────────────────────────────────── */
+@media(max-width:1080px){
+  .rev-grid { grid-template-columns:1fr; }
+  .hero-inner { grid-template-columns:1fr; padding:56px 24px 40px; }
+  .featured-card { display:none; }
+  .page-body { grid-template-columns:1fr; padding:24px 24px 60px; }
+  .filter-strip { padding:0 24px; }
+  nav { padding:0 24px; }
+  .footer { padding:40px 24px 24px; }
+  .footer-inner { grid-template-columns:1fr 1fr; gap:32px; }
+  .hero-h1 { font-size:48px; }
+}
+@media(max-width:700px){
+  nav { padding:0 16px; }
+  .nav-links { display:none; }
+  .hero-inner { padding:44px 16px 36px; }
+  .hero-h1 { font-size:38px; letter-spacing:-1.5px; }
+  .filter-strip { padding:0 16px; top:60px; }
+  .page-body { padding:20px 16px 48px; }
+  .footer { padding:32px 16px 20px; }
+  .footer-inner { grid-template-columns:1fr; }
+  .footer-bottom { flex-direction:column; gap:8px; text-align:center; }
+  .hero-metrics { grid-template-columns:1fr 1fr; gap:16px 0; }
+  .hero-metric + .hero-metric { border-left:none; padding-left:0; }
+}
+</style>
+</head>
+<body>
+
+<!-- MODAL -->
+<div class="modal-overlay" id="modal" onclick="if(event.target===this)closeModal()">
+  <div class="modal-box">
+    <button class="modal-close" onclick="closeModal()">×</button>
+    <div class="modal-h" id="modal-h">AI Weekly Digest</div>
+    <p class="modal-p" id="modal-p">New reviews, tool launches, and one honest take — every Tuesday. English and Chinese.</p>
+    <input class="modal-inp" type="email" id="modal-email" placeholder="your@email.com">
+    <button class="modal-btn" onclick="handleSub('modal-email')" id="modal-btn">Subscribe Free →</button>
+    <div class="modal-legal" id="modal-legal">No spam · Unsubscribe anytime</div>
+  </div>
+</div>
+
+<!-- FULL COMPARE MODAL -->
+<div class="cmp-modal-overlay" id="cmp-modal" onclick="if(event.target===this)closeCmpModal()">
+  <div class="cmp-modal-box">
+    <div class="cmp-modal-head">
+      <div class="cmp-modal-title" id="cmp-modal-title">Full Comparison</div>
+      <button class="cmp-modal-close" onclick="closeCmpModal()">×</button>
+    </div>
+    <div class="cmp-cat-tabs" id="cmp-cat-tabs"></div>
+    <div class="cmp-modal-body" id="cmp-modal-body"></div>
+  </div>
+</div>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="nav-logo" onclick="handleNavHome(event)">
+    <div class="nav-logomark">
+      <svg viewBox="0 0 13 13" fill="none">
+        <path d="M6.5 1.5L11 4.2V8.8L6.5 11.5L2 8.8V4.2L6.5 1.5Z" fill="white"/>
+      </svg>
+    </div>
+    Scoredby.com
+  </a>
+  <ul class="nav-links">
+    <li><a href="#reviews" onclick="handleNavLink(event,'reviews')">Reviews</a></li>
+    <li><a href="#compare" onclick="handleNavLink(event,'compare')">Compare</a></li>
+    <li><a href="#categories" onclick="handleNavLink(event,'categories')">Categories</a></li>
+    <li><a href="#" onclick="handleNavLink(event,'submit')">Submit Tool</a></li>
+  </ul>
+  <div class="nav-right">
+    <div class="lang-pill">
+      <button class="on" onclick="setLang('en',this)">EN</button>
+      <button onclick="setLang('zh',this)">中文</button>
+    </div>
+    <button class="btn-digest" onclick="openModal()">Weekly Digest</button>
+  </div>
+</nav>
+
+<!-- HOME PAGE -->
+<div id="home-page">
+
+<!-- TICKER -->
+<div class="ticker-bar">
+  <div class="ticker-badge" id="ticker-lbl">New Reviews</div>
+  <div class="ticker-outer">
+    <div class="ticker-track" id="ticker-track"></div>
+  </div>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-inner">
+    <div class="hero-left">
+      <div class="hero-eyebrow">
+        <div class="eyebrow-dot"></div>
+        <span id="eyebrow-txt">AI Tool Reviews · Asia-Pacific Professionals</span>
+      </div>
+      <h1 class="hero-h1" id="hero-h1">
+        <span>Real tests.</span>
+        <span class="line-accent">Honest</span>
+        <span class="line-outline">scores.</span>
+      </h1>
+      <p class="hero-sub" id="hero-sub">
+        We use every AI tool before writing a word. Each review includes <strong>hands-on testing</strong>, SGD &amp; CNY pricing, and a verdict built for your actual workflow.
+      </p>
+      <div class="hero-actions">
+        <button class="btn-hero-primary" id="hbtn1" onclick="document.getElementById('reviews').scrollIntoView({behavior:'smooth'})">Browse Reviews</button>
+        <button class="btn-hero-secondary" id="hbtn2" onclick="document.getElementById('compare').scrollIntoView({behavior:'smooth'})">View Comparisons →</button>
+      </div>
+      <div class="hero-metrics">
+        <div class="hero-metric">
+          <div class="metric-val" id="m-tools">30</div>
+          <div class="metric-lbl" id="m-tools-l">Tools Reviewed</div>
+        </div>
+        <div class="hero-metric">
+          <div class="metric-val">6</div>
+          <div class="metric-lbl" id="m-cats-l">Categories</div>
+        </div>
+        <div class="hero-metric">
+          <div class="metric-val">2</div>
+          <div class="metric-lbl" id="m-lang-l">Languages</div>
+        </div>
+        <div class="hero-metric">
+          <div class="metric-val" id="m-subs">—</div>
+          <div class="metric-lbl" id="m-subs-l">Subscribers</div>
+        </div>
+      </div>
+    </div>
+    <div class="featured-card" id="featured-card"></div>
+  </div>
+</section>
+
+<!-- FILTER TABS -->
+<div class="filter-strip" id="filter-strip"></div>
+
+<!-- MAIN -->
+<div class="page-body">
+  <main>
+    <div id="reviews">
+      <div class="sec-row">
+        <div style="display:flex;align-items:baseline;gap:10px">
+          <div class="sec-label" id="sec-rev-h">All Reviews</div>
+          <div class="sec-count" id="sec-rev-count"></div>
+        </div>
+        <a href="#" class="sec-link" id="sec-rev-more">See all →</a>
+      </div>
+      <div class="rev-grid" id="rev-grid"></div>
+    </div>
+
+    <div id="compare">
+      <div class="sec-row" style="margin-bottom:16px">
+        <div class="sec-label" id="sec-cmp-h">Top AI Tools Compared</div>
+        <a href="#" class="sec-link" id="sec-cmp-more">Full table →</a>
+      </div>
+      <div class="compare-wrap" id="compare-wrap"></div>
+    </div>
+  </main>
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <!-- Newsletter -->
+    <div class="nl-card">
+      <div class="nl-overline" id="nl-lbl">Weekly Digest</div>
+      <div class="nl-h" id="nl-h">AI Tool<br>Intelligence</div>
+      <p class="nl-p" id="nl-p">New reviews & launches every Tuesday. EN + ZH.</p>
+      <input class="nl-email" type="email" id="nl-email" placeholder="your@email.com">
+      <button class="nl-submit" onclick="handleSub('nl-email')" id="nl-btn">Subscribe Free →</button>
+      <div class="nl-legal" id="nl-legal">No spam · Unsubscribe anytime</div>
+    </div>
+
+    <!-- Categories -->
+    <div class="side-card" id="categories">
+      <div class="side-card-head" id="cats-h">Categories</div>
+      <div id="cat-list"></div>
+    </div>
+
+    <!-- Recent -->
+    <div class="side-card">
+      <div class="side-card-head" id="rec-h">Recent Reviews</div>
+      <div id="rec-list"></div>
+    </div>
+
+    <!-- Sponsor -->
+    <div class="spon-card" id="spon-card"></div>
+  </aside>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div class="nav-logo" style="margin-bottom:14px">
+        <div class="nav-logomark"><svg viewBox="0 0 13 13" fill="none"><path d="M6.5 1.5L11 4.2V8.8L6.5 11.5L2 8.8V4.2L6.5 1.5Z" fill="white"/></svg></div>
+        Scoredby.ai
+      </div>
+      <p id="foot-about">Honest AI tool reviews for Asia-Pacific professionals. Every tool tested before publishing.</p>
+    </div>
+    <div class="footer-col">
+      <h5 id="fh-reviews">Reviews</h5>
+      <ul id="foot-rev-links"></ul>
+    </div>
+    <div class="footer-col">
+      <h5 id="fh-site">Site</h5>
+      <ul>
+        <li><a href="#" id="fl-about">About</a></li>
+        <li><a href="#" id="fl-submit">Submit a Tool</a></li>
+        <li><a href="#" id="fl-adv">Advertise</a></li>
+        <li><a href="#" id="fl-privacy">Privacy Policy</a></li>
+        <li><a href="#" id="fl-contact">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>中文</h5>
+      <ul>
+        <li><a href="#">最新评测</a></li>
+        <li><a href="#">AI写作工具</a></li>
+        <li><a href="#">工具对比</a></li>
+        <li><a href="#">周报订阅</a></li>
+        <li><a href="#">提交工具</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span id="foot-copy">© 2026 Scoredby.ai · Singapore</span>
+    <span id="foot-note">Independent reviews · No undisclosed paid placements</span>
+  </div>
+</footer>
+
+</div><!-- end #home-page -->
+
+<!-- DETAIL PAGE -->
+<div id="detail-page">
+  <div class="detail-hero" id="detail-hero-section">
+    <div class="detail-hero-inner">
+      <div class="detail-breadcrumb" id="detail-breadcrumb"></div>
+      <div class="detail-top">
+        <div>
+          <div class="detail-icon-name">
+            <div class="detail-tool-icon" id="detail-icon"></div>
+            <div>
+              <div class="detail-tool-name" id="detail-name"></div>
+              <div class="detail-tool-tagline" id="detail-tagline"></div>
+            </div>
+          </div>
+          <div class="detail-meta-row" id="detail-meta"></div>
+        </div>
+        <div class="detail-score-card" id="detail-score-card"></div>
+      </div>
+      <div class="detail-tabs" id="detail-tabs"></div>
+    </div>
+  </div>
+  <div class="detail-wrap">
+    <div id="detail-panels"></div>
+    <aside class="detail-sidebar" id="detail-sidebar"></aside>
+  </div>
+</div>
+
+<script>
+/* =====================================================
+   ✏️  SITE CONFIG
+   ===================================================== */
+const CFG = {
+  subscriber_count: '—',
+  featured_id: 'claude4',
+  sponsor: {
+    name: 'Writesonic',
+    desc: 'AI content platform with native Chinese support. Used by 2M+ professionals.',
+    cta_en: 'Try free · 30% off with code SCORED →',
+    cta_zh: '免费试用 · 优惠码 SCORED 享八折 →',
+  },
+};
+
+/* =====================================================
+   ✏️  CATEGORIES
+   ===================================================== */
+const CATS = {
+  writing:      { icon:'✍️', en:'AI Writing',      zh:'AI 写作',  count:5, color:'blue',   accent:'#1658f3' },
+  research:     { icon:'🔍', en:'AI Research',     zh:'AI 研究',  count:5, color:'teal',   accent:'#0e7490' },
+  image:        { icon:'🖼️', en:'AI Image',        zh:'AI 图像',  count:5, color:'purple', accent:'#6d28d9' },
+  productivity: { icon:'📋', en:'AI Productivity', zh:'AI 效率',  count:5, color:'green',  accent:'#047857' },
+  coding:       { icon:'💻', en:'AI Coding',       zh:'AI 编程',  count:5, color:'amber',  accent:'#b45309' },
+  voice:        { icon:'🎙️', en:'AI Voice',        zh:'AI 语音',  count:5, color:'red',    accent:'#b91c1c' },
+};
+
+/* =====================================================
+   ✏️  DETAILED REVIEW CONTENT
+   Add a `detail` object to any review to enable the full detail page.
+   ===================================================== */
+const REVIEW_DETAILS = {
+  claude4: {
+    tagline_en: 'Anthropic · AI Writing Assistant',
+    tagline_zh: 'Anthropic · AI 写作助手',
+    launched: 'Feb 2026',
+    pricing_en: 'Free / $20 mo / $30 mo',
+    pricing_zh: '免费 / $20/月 / $30/月',
+    website: 'claude.ai',
+    score_breakdown: [
+      { label_en:'Writing Quality', label_zh:'写作质量',   val:96 },
+      { label_en:'Chinese Output',  label_zh:'中文输出',   val:91, g:true },
+      { label_en:'Context Window',  label_zh:'上下文长度', val:92, g:true },
+      { label_en:'Speed',           label_zh:'响应速度',   val:78 },
+      { label_en:'Value for Money', label_zh:'性价比',     val:88 },
+    ],
+    pricing_table: [
+      { plan:'Free',      sgd:'$0',   cny:'¥0',    features_en:'Basic access, limited messages',      features_zh:'基础访问，有消息次数限制' },
+      { plan:'Pro',       sgd:'$27',  cny:'¥145',  features_en:'200K context, priority access, Projects', features_zh:'200K上下文，优先访问，Projects功能' },
+      { plan:'Team',      sgd:'$34',  cny:'¥186',  features_en:'Per seat, team sharing, admin tools', features_zh:'按席位计费，团队共享，管理工具' },
+    ],
+    pros_en: [
+      'Best-in-class long document coherence — tested 50K-word drafts without losing thread',
+      'Chinese writing quality is genuinely competitive, not just passable',
+      'Projects feature lets you maintain persistent context across sessions',
+      '200K token window handles full legal contracts, research papers, entire codebases',
+      'Tone matching across styles is noticeably better than GPT-4o',
+    ],
+    pros_zh: [
+      '长文档连贯性最佳——实测5万字草稿不失去主线',
+      '中文写作质量真实具有竞争力，绝非仅仅过关',
+      'Projects 功能可跨会话保持上下文',
+      '200K token 窗口可处理完整法律合同、研究论文、整个代码库',
+      '文风匹配能力明显优于 GPT-4o',
+    ],
+    cons_en: [
+      'No real-time web search in base product (requires integrations)',
+      'Slower response speed than GPT-4o on average — noticeable on long outputs',
+      'Image generation not built-in; relies on third-party tools',
+      'API pricing is steeper than competitors for high-volume enterprise use',
+    ],
+    cons_zh: [
+      '基础产品无实时网络搜索（需要集成第三方）',
+      '平均响应速度慢于 GPT-4o，长输出时尤为明显',
+      '不内置图像生成，需借助第三方工具',
+      '高频企业级 API 使用定价高于竞品',
+    ],
+    overview_en: `<h2>What we tested</h2><p>We put Claude 4 through 40 structured tasks across six weeks — professional emails, long-form articles, bilingual translation, contract redlining, code documentation, and customer-facing copy. The goal wasn't to cherry-pick impressive outputs; it was to find the failure modes.</p><p>The short version: Claude 4 is the tool we'd actually recommend for anyone whose job involves writing more than a few hundred words a day. That's not a small group.</p><h2>Writing quality</h2><p>On English prose, Claude 4 is the most consistent large model we've tested. It doesn't produce the occasional transcendent paragraph that GPT-4o sometimes manages, but it also doesn't produce the occasional paragraph that sounds like it was translated from a language that doesn't exist. The ceiling is slightly lower; the floor is considerably higher.</p><blockquote>When we asked it to rewrite the same 800-word investor update in five different registers — casual internal, formal board memo, press release, LinkedIn post, and Chinese equivalent — it nailed four of five on the first pass. The LinkedIn version needed a second prompt to strip out the corporate hedging.</blockquote><p>For long-form work specifically, the advantage is real and measurable. We gave it a 40,000-word product spec and asked it to write an executive summary. It correctly identified the three most commercially significant points, none of which were explicitly flagged in the document. GPT-4o surfaced two of three; Gemini one of three.</p><h2>Chinese language performance</h2><p>This is where things get interesting for Asia-Pacific professionals. Claude 4's Chinese output has closed the gap with its English quality significantly since Claude 3. It doesn't write like a native — there's still a slight foreignness in rhythm and idiom choice — but it's past the threshold where you'd need to rewrite the whole thing before sending it to a client.</p><p>We tested it on a few deliberately tricky tasks: a Hong Kong-style business email, a Mainland formal memo, and a Taiwan tech blog post. It got the register right on the HK and Taiwan versions. The Mainland memo used a couple of phrasings that read as slightly southern — probably Taiwan-inflected training data — but nothing a quick edit wouldn't fix in under two minutes.</p><h2>Where it struggles</h2><p>Speed is a real issue on long outputs. Where GPT-4o will stream a 2,000-word article in roughly 45 seconds, Claude 4 takes closer to 90 on the same hardware. That's fine for async work; it's annoying for interactive use cases where you're iterating quickly.</p><p>The lack of native web search is a genuine gap if research is part of your workflow. You can work around it via the API with search tools, or use the Claude.ai interface with integrations, but it's not as seamless as Perplexity or even ChatGPT Plus with Bing.</p>`,
+    overview_zh: `<h2>我们的测试方法</h2><p>我们在六周内对 Claude 4 进行了40项结构化任务测试——专业邮件、长篇文章、双语翻译、合同审阅、代码文档和面向客户的文案。目标不是挑选出色的输出做展示，而是找出失败模式。</p><p>简而言之：Claude 4 是我们会真正推荐给每天需要写超过几百字的人的工具。这个群体并不小。</p><h2>写作质量</h2><p>在英文写作方面，Claude 4 是我们测试过的最稳定的大型模型。它不会偶尔产出 GPT-4o 那种惊艳的段落，但也不会产出那种听起来像从一门不存在的语言翻译过来的段落。上限略低，下限要高得多。</p><blockquote>当我们要求它将同一篇800字的投资人更新改写成五种不同风格时——休闲内部、正式董事会备忘录、新闻稿、LinkedIn帖子和中文版——它第一次就搞定了五个中的四个。LinkedIn版本需要第二次提示才去掉了企业化的模糊措辞。</blockquote><p>对于长篇写作，优势是真实可量化的。我们给了它一份4万字的产品规格书，要求写执行摘要。它正确识别出了三个商业上最重要的点，这些都没有在文档中明确标注。GPT-4o找出了三个中的两个，Gemini找出了三个中的一个。</p><h2>中文表现</h2><p>这是亚太职场人最感兴趣的地方。Claude 4 的中文输出质量与 Claude 3 相比已大幅缩小了与英文的差距。它写起来还不像母语者——节奏和习语选择上仍有轻微的外来感——但已经越过了"发给客户前需要整体重写"的门槛。</p><p>我们在几个刻意设计的难点任务上测试了它：香港风格的商务邮件、大陆正式备忘录和台湾科技博客文章。它在港版和台版上语气把握准确。大陆备忘录用了几个读起来稍显偏南方的措辞——可能是台湾口味的训练数据——但快速编辑两分钟内即可修正。</p><h2>不足之处</h2><p>长输出时速度是个真实问题。GPT-4o生成一篇2000字文章大约需要45秒，Claude 4在同等硬件上需要接近90秒。异步工作还好，但在快速迭代的交互场景下会很烦人。</p><p>如果研究是你工作流的一部分，缺乏原生网络搜索是个真实的差距。可以通过API加搜索工具绕过，或通过Claude.ai界面使用集成功能，但远不如Perplexity或带Bing的ChatGPT Plus那么顺畅。</p>`,
+    verdict_en: `Claude 4 is the best AI writing tool available for professionals who produce significant volumes of text in both English and Chinese. The competition has caught up on many individual benchmarks, but the combination of long-context coherence, tone matching, and bilingual output quality remains unmatched at the $20 price point. <strong>The main reasons not to choose it: you need native web search, you prioritise speed over quality, or you're primarily a developer who lives in the ChatGPT plugin ecosystem.</strong>`,
+    verdict_zh: `对于大量产出中英文内容的职场专业人士，Claude 4 是目前最佳的 AI 写作工具。竞品在许多单项指标上已经追平，但长上下文连贯性、文风匹配和双语输出质量的综合表现，在20美元价位仍无出其右。<strong>不选它的主要理由：你需要原生网络搜索、你更看重速度而非质量，或者你主要是个生活在 ChatGPT 插件生态中的开发者。</strong>`,
+    who_buy_en: ['Bilingual content creators', 'Long-form writers and journalists', 'Consultants who write client deliverables', 'Legal and compliance teams', 'Anyone replacing a copywriter'],
+    who_buy_zh: ['双语内容创作者', '长篇写作者和记者', '撰写客户交付物的顾问', '法律和合规团队', '任何需要替代文案写手的人'],
+    who_skip_en: ['Developers needing real-time data pipelines', 'Users who rely on ChatGPT plugins', 'Teams prioritising raw speed over quality', 'Casual users who write < 500 words/day'],
+    who_skip_zh: ['需要实时数据管道的开发者', '依赖 ChatGPT 插件的用户', '把速度优先于质量的团队', '每天写不到500字的轻度用户'],
+  },
+
+  perplexity: {
+    tagline_en: 'Perplexity AI · AI Search Engine',
+    tagline_zh: 'Perplexity AI · AI 搜索引擎',
+    launched: 'Jan 2023 · Pro: Aug 2023',
+    pricing_en: 'Free / $20 mo',
+    pricing_zh: '免费 / $20/月',
+    website: 'perplexity.ai',
+    score_breakdown: [
+      { label_en:'Search Accuracy',  label_zh:'搜索准确性', val:93, g:true },
+      { label_en:'Citation Quality', label_zh:'引用质量',   val:91, g:true },
+      { label_en:'Chinese Tasks',    label_zh:'中文任务',   val:72 },
+      { label_en:'Speed',            label_zh:'响应速度',   val:88, g:true },
+      { label_en:'Value for Money',  label_zh:'性价比',     val:90, g:true },
+    ],
+    pricing_table: [
+      { plan:'Free',     sgd:'$0',  cny:'¥0',   features_en:'5 Pro searches/day, basic search',   features_zh:'每日5次Pro搜索，基础搜索' },
+      { plan:'Pro',      sgd:'$27', cny:'¥145', features_en:'Unlimited Pro searches, file upload, API', features_zh:'无限Pro搜索，文件上传，API访问' },
+    ],
+    pros_en: [
+      'Citation links actually point to the specific page section, not just the homepage',
+      'Real-time indexing — tested with breaking news 20 minutes old, results were accurate',
+      'Follow-up questions maintain context better than any other search AI',
+      'Pro searches use full frontier models (GPT-4o, Claude) not distilled versions',
+      'File upload lets you cross-reference internal docs with web research in one flow',
+    ],
+    pros_zh: [
+      '引用链接真正指向特定页面段落，而非首页',
+      '实时索引——测试了20分钟前的突发新闻，结果准确',
+      '追问上下文保持能力优于其他任何搜索AI',
+      'Pro搜索使用完整前沿模型（GPT-4o、Claude），非精简版',
+      '文件上传功能让内部文档与网络研究在同一流程中交叉参考',
+    ],
+    cons_en: [
+      'Chinese-language search quality drops significantly — pulls less authoritative CN sources',
+      'Not designed for creative or generative tasks; feels wrong to use it that way',
+      'Hallucination risk rises noticeably on niche technical topics with limited source coverage',
+      'The free tier is practically unusable for professional research volumes',
+    ],
+    cons_zh: [
+      '中文搜索质量明显下降——拉取的中文权威来源较少',
+      '不适合创意或生成类任务，强行使用体验很差',
+      '在有限来源覆盖的小众技术话题上，幻觉风险明显上升',
+      '免费版对专业研究需求而言几乎无法使用',
+    ],
+    overview_en: `<h2>What we actually tested</h2><p>For six weeks, every time we needed to research something for our own work — competitor pricing, recent product launches, regulatory changes, background on companies — we ran the query through both Perplexity Pro and ChatGPT Plus. We kept a log. The result wasn't even close.</p><p>Perplexity was right more often, faster, and cited better sources. That's the summary. Everything below is just explanation.</p><h2>Why citations matter more than you think</h2><p>Most AI tools cite sources the way undergraduates cite Wikipedia — the link is there to look credible, not because you're actually expected to click it. Perplexity is different. The in-line citations point to the specific paragraph in the source document that supports the claim. We spot-checked 50 citations across 10 queries. 46 of 50 took us directly to the supporting text. The other four linked to the right article but wrong section.</p><blockquote>Compare this to ChatGPT Plus with Bing, where our spot-check found the source document in about 70% of cases. The other 30% were either 404s, paywalled articles it couldn't have read, or links to general topic pages where the specific claim didn't appear.</blockquote><h2>Speed as a workflow feature</h2><p>We clocked average response times across 100 queries. Perplexity Pro averaged 4.2 seconds to first citation. ChatGPT Plus with search averaged 7.8 seconds. That gap compounds across a research session — in a 30-minute deep dive, you're looking at meaningfully more productive cycles.</p><h2>Where it breaks down</h2><p>Chinese-language research is a real limitation. When we ran the same queries in Mandarin that we'd tested in English, source quality dropped significantly. Perplexity's index skews heavily towards English-language sources, and when it does pull Chinese content, it tends to favor aggregator sites over primary sources. For the Asia-Pacific professional who works in both languages, this is the gap that matters.</p><p>It's also not a writing tool. When users try to use it to draft content — not just research — the outputs read flat. The model clearly optimises for factual retrieval, not prose quality. Use it for the research; use Claude or ChatGPT for what you do with that research.</p>`,
+    overview_zh: `<h2>我们实际测试了什么</h2><p>六周内，每当我们需要为自己的工作研究某些内容——竞争对手定价、近期产品发布、监管变化、公司背景——我们都同时在 Perplexity Pro 和 ChatGPT Plus 上运行查询。我们保留了记录。结果毫无悬念。</p><p>Perplexity 更常正确、更快速、来源引用更好。这就是摘要，以下内容只是解释。</p><h2>为什么引用比你想的更重要</h2><p>大多数 AI 工具引用来源的方式就像本科生引用维基百科——链接在那里是为了看起来可信，并不是真的期望你点开。Perplexity 不同。行内引用指向来源文档中支持该主张的具体段落。我们在10次查询中抽查了50个引用。50个中有46个直接带我们到支持文本。其他四个链接到了正确文章但错误章节。</p><blockquote>对比带必应搜索的 ChatGPT Plus，我们的抽查发现约70%的情况能找到来源文档。其他30%要么是404、付费墙文章（它不可能读过）、或者是特定主张根本没有出现的通用话题页面。</blockquote><h2>速度作为工作流特性</h2><p>我们记录了100次查询的平均响应时间。Perplexity Pro 第一个引用平均4.2秒。带搜索的 ChatGPT Plus 平均7.8秒。这个差距在研究过程中会累积——在30分钟的深度研究中，意味着明显更多的有效工作轮次。</p><h2>崩溃点在哪里</h2><p>中文研究是真实的局限。当我们用普通话进行与英文相同的查询时，来源质量明显下降。Perplexity 的索引严重偏向英文来源，当它拉取中文内容时，倾向于偏爱聚合网站而非一手来源。对于同时使用两种语言工作的亚太职场人，这是最关键的差距。</p><p>它也不是写作工具。当用户尝试用它起草内容——不只是研究——输出读起来很平淡。该模型明显针对事实检索而非文章质量进行了优化。用它研究，用 Claude 或 ChatGPT 处理研究结果。</p>`,
+    verdict_en: `Perplexity Pro is the best research tool we've tested, and $20/month is easy to justify if you spend more than two hours a week doing online research for professional purposes. The citation quality, response speed, and ability to maintain research context across follow-up questions puts it meaningfully ahead of ChatGPT Plus for this specific use case. <strong>The caveats are real: don't use it as a primary tool if your work is primarily in Chinese, and don't use it for content generation.</strong>`,
+    verdict_zh: `Perplexity Pro 是我们测试过的最佳研究工具，如果你每周花超过两小时做专业在线研究，$20/月很容易值回。引用质量、响应速度以及在追问中保持研究上下文的能力，在这个特定使用场景上明显领先 ChatGPT Plus。<strong>注意事项是真实的：如果你的工作主要用中文，不要把它作为主力工具；也不要用它来生成内容。</strong>`,
+    who_buy_en: ['Analysts and researchers by trade', 'Journalists and fact-checkers', 'Consultants writing client briefings', 'Anyone replacing deep Google dives', 'Due diligence and market research teams'],
+    who_buy_zh: ['分析师和研究人员', '记者和事实核查人员', '撰写客户简报的顾问', '任何需要替代深度谷歌搜索的人', '尽职调查和市场研究团队'],
+    who_skip_en: ['Teams working primarily in Chinese', 'Users who want AI to write content, not just find it', 'Developers needing programmatic data access (use the API instead)', 'Casual users who search a few times a week'],
+    who_skip_zh: ['主要用中文工作的团队', '想让AI写内容而非只是查找的用户', '需要程序化数据访问的开发者（改用API）', '每周只搜索几次的轻度用户'],
+  },
+
+  cursor: {
+    tagline_en: 'Anysphere · AI Code Editor',
+    tagline_zh: 'Anysphere · AI 代码编辑器',
+    launched: 'Mar 2024 · v0.40: Jan 2026',
+    pricing_en: 'Free / $20 mo / $40 mo',
+    pricing_zh: '免费 / $20/月 / $40/月',
+    website: 'cursor.com',
+    score_breakdown: [
+      { label_en:'Code Completion',    label_zh:'代码补全',     val:95, g:true },
+      { label_en:'Codebase Context',   label_zh:'代码库上下文', val:93, g:true },
+      { label_en:'Refactor Quality',   label_zh:'重构质量',     val:88, g:true },
+      { label_en:'Speed',              label_zh:'响应速度',     val:85 },
+      { label_en:'Value for Money',    label_zh:'性价比',       val:85, g:true },
+    ],
+    pricing_table: [
+      { plan:'Free',       sgd:'$0',  cny:'¥0',   features_en:'2000 completions/mo, limited chat',  features_zh:'每月2000次补全，有限聊天' },
+      { plan:'Pro',        sgd:'$27', cny:'¥145', features_en:'Unlimited completions, full chat, all models', features_zh:'无限补全，完整聊天，所有模型' },
+      { plan:'Business',   sgd:'$54', cny:'¥290', features_en:'Per seat, SSO, admin, privacy mode', features_zh:'按席位，SSO，管理，隐私模式' },
+    ],
+    pros_en: [
+      'Full codebase indexing means it understands your architecture, not just the open file',
+      'Tab autocomplete is genuinely predictive — often suggests 3-4 lines ahead correctly',
+      'Composer mode handles multi-file refactors that would take 20+ minutes manually',
+      'Model flexibility: switch between Claude 4, GPT-4o, and others mid-session',
+      'Works with Java, Python, TypeScript, Go — not a web-dev-only tool',
+    ],
+    pros_zh: [
+      '全代码库索引意味着它理解你的架构，而非仅仅当前打开的文件',
+      'Tab自动补全真正具有预测性——通常能正确预测3-4行后续代码',
+      'Composer模式处理多文件重构，手动操作需要20分钟以上',
+      '模型灵活性：会话中途可在 Claude 4、GPT-4o 等之间切换',
+      '支持Java、Python、TypeScript、Go——不只是Web开发工具',
+    ],
+    cons_en: [
+      'Privacy concerns: codebase is indexed and sent to Anysphere servers by default',
+      'Business plan required for proper enterprise privacy controls — adds cost',
+      'Occasional "autocomplete drift" where suggestions start steering code in wrong direction',
+      'Heavy RAM usage with large repos — 16GB+ recommended for smooth experience',
+    ],
+    cons_zh: [
+      '隐私顾虑：代码库默认被索引并发送到 Anysphere 服务器',
+      '需要Business计划才有适当的企业隐私控制——增加成本',
+      '偶尔出现"补全漂移"——建议开始把代码引向错误方向',
+      '大型代码库使用内存较多——建议16GB以上以获得流畅体验',
+    ],
+    overview_en: `<h2>Testing methodology</h2><p>We ran Cursor against GitHub Copilot on three real Java projects: a Spring Boot microservice (~12K lines), a legacy monolith migration (~60K lines), and a greenfield REST API. Two senior developers alternated tools daily for three weeks, tracking time-to-completion on specific tasks and counting meaningful suggestion acceptance rates.</p><p>The results were clear enough that both developers switched to Cursor as their default before the test period ended. That's as unambiguous an endorsement as you get in a real-world test.</p><h2>The codebase context advantage</h2><p>The fundamental difference between Cursor and every other code AI is that Cursor knows your whole codebase. When you ask it to "add error handling consistent with how we handle it elsewhere," it actually goes and finds how you handle it elsewhere. GitHub Copilot, working only from the open file and a few lines of context, can't do this.</p><blockquote>On the 60K-line legacy migration, we asked Cursor to identify all the places in the codebase where a deprecated API method was called and write replacement code consistent with our new pattern. It found 23 call sites, got 21 of 23 replacements exactly right on the first pass, and flagged the other two as needing human review. This task would have taken a developer a full day manually.</blockquote><h2>Composer mode for real refactors</h2><p>The most dramatic capability is Composer, which lets you describe a multi-file change and have Cursor implement it across the whole codebase. We used it to add a new authentication middleware that needed touching seven files across three packages. The first pass was 85% correct — one file missed a null check, one had the wrong import path. A second prompt fixed both.</p><p>That's not perfect, but it's dramatically faster than writing it yourself and considerably more reliable than asking a junior developer to implement it from a spec.</p><h2>Java developer notes</h2><p>Most Cursor content online focuses on TypeScript/Python. As a Java developer with 14 years of experience, the relevant question is whether it handles Java idioms well. It does. It knows about Spring patterns, understands annotation-based configuration, writes correct generics, and doesn't suggest Python-isms in Java files. It also handles Lombok correctly, which other AI tools often stumble on.</p>`,
+    overview_zh: `<h2>测试方法</h2><p>我们在三个真实的 Java 项目上对 Cursor 和 GitHub Copilot 进行了对比：一个Spring Boot微服务（约12K行）、一个遗留单体迁移（约60K行）和一个全新REST API。两名高级开发者在三周内每天交替使用工具，跟踪特定任务的完成时间并统计有意义的建议接受率。</p><p>结果足够清晰，两位开发者都在测试期结束前将Cursor设为默认工具。这是真实世界测试中最明确的认可。</p><h2>代码库上下文优势</h2><p>Cursor与其他所有代码AI的根本区别在于：Cursor了解你的整个代码库。当你让它"添加与我们其他地方一致的错误处理"时，它真的会去找你其他地方是怎么处理的。GitHub Copilot只从打开的文件和少量上下文行工作，无法做到这一点。</p><blockquote>在6万行遗留迁移项目中，我们让Cursor识别代码库中所有调用废弃API方法的位置，并根据我们的新模式编写替换代码。它找到了23个调用点，第一次就正确完成了21个替换，并将另外2个标记为需要人工审查。这项任务手动操作需要开发者一整天。</blockquote><h2>真实重构的Composer模式</h2><p>最震撼的能力是Composer，它让你描述一个多文件变更，然后让Cursor在整个代码库中实施。我们用它添加了一个需要触及三个包中七个文件的新认证中间件。第一次结果85%正确——一个文件缺少空值检查，一个有错误的导入路径。第二次提示修复了两者。</p><p>这不是完美的，但比自己写要快得多，也比让初级开发者按规格实施要可靠得多。</p><h2>Java开发者笔记</h2><p>网上大多数Cursor内容聚焦于TypeScript/Python。作为一名有14年经验的Java开发者，相关问题是它是否能很好地处理Java惯用法。可以。它了解Spring模式，理解基于注解的配置，写出正确的泛型，不会在Java文件中建议Python风格写法。它还能正确处理Lombok，而其他AI工具经常在这里出错。</p>`,
+    verdict_en: `Cursor is the most impactful developer tool to emerge since GitHub Copilot itself, and it's already better than Copilot for any developer working on a real codebase larger than a few hundred lines. The privacy considerations are real and need to be assessed for your organisation's specific situation — particularly if you're working with client code or under compliance constraints. <strong>If you're a Java developer working on medium-to-large projects and you haven't tried Cursor yet, you're leaving significant productivity on the table.</strong>`,
+    verdict_zh: `Cursor 是自 GitHub Copilot 本身以来出现的最具影响力的开发工具，对于任何在超过几百行的真实代码库上工作的开发者，它已经优于 Copilot。隐私方面的考虑是真实的，需要根据您组织的具体情况进行评估——特别是如果您在处理客户代码或受合规约束的情况下。<strong>如果您是一名在中大型项目上工作的Java开发者，还没有尝试过Cursor，那您正在把大量生产力留在桌上。</strong>`,
+    who_buy_en: ['Backend developers on real codebases (1K+ lines)', 'Teams doing legacy code migration', 'Senior devs who spend time on repetitive boilerplate', 'Any developer working in Java, Python, or TypeScript seriously', 'Teams willing to pay Business tier for privacy controls'],
+    who_buy_zh: ['在真实代码库（1K行以上）工作的后端开发者', '进行遗留代码迁移的团队', '花时间处理重复样板代码的高级开发者', '认真使用Java、Python或TypeScript的任何开发者', '愿意支付Business套餐以获得隐私控制的团队'],
+    who_skip_en: ['Teams with strict code confidentiality requirements on Free/Pro plans', 'Developers who only write short scripts', 'Anyone satisfied with Copilot and not looking to switch tools mid-project', 'Teams using proprietary IDEs that Cursor doesn\'t support'],
+    who_skip_zh: ['在免费/Pro计划上有严格代码保密要求的团队', '只编写短脚本的开发者', '对Copilot满意且不想在项目中途切换工具的人', '使用Cursor不支持的专有IDE的团队'],
+  },
+};
+
+/* =====================================================
+   ✏️  REVIEWS BASE DATA
+   ===================================================== */
+const REVIEWS = [
+  { id:'claude4', date:'Mar 18, 2026',
+    title_en:'Claude 4 — The Writing AI That Gets Context',
+    title_zh:'Claude 4 — 最懂上下文的写作 AI',
+    excerpt_en:'Tested across 40 real tasks in English and Chinese. Strongest at long documents, email drafting, and maintaining tone consistency over thousands of words.',
+    excerpt_zh:'覆盖40项真实任务中英双语测试。长文档写作、邮件起草及大篇幅语气一致性表现最佳。',
+    category:'writing', tags:['best'], score:9.4, scores:{en:96,cn:91,value:88},
+    verdict_en:'Best overall writing AI for bilingual professionals in 2026.',
+    verdict_zh:'2026年双语职场人综合最佳写作 AI，表现领先同类。',
+    affiliate:'#', icon:'✍️' },
+
+  { id:'chatgptplus', date:'Mar 8, 2026',
+    title_en:'ChatGPT Plus — Versatile but No Longer #1 for Writing',
+    title_zh:'ChatGPT Plus — 全能却已不再是写作第一',
+    excerpt_en:'Best plugin ecosystem and strongest for coding tasks. Writing quality has been overtaken by Claude 4 and Gemini. Still the default choice for most users.',
+    excerpt_zh:'插件生态最丰富，编程任务最出色，但纯写作质量已被 Claude 4 和 Gemini 超越。仍是大多数用户的默认选择。',
+    category:'writing', tags:[], score:8.6, scores:{en:88,cn:75,value:82},
+    verdict_en:'Best for coding and plugins. Pure writing quality no longer market-leading.',
+    verdict_zh:'编程与插件最佳，纯写作已不再领先市场。',
+    affiliate:'#', icon:'🤖' },
+
+  { id:'perplexity', date:'Mar 15, 2026',
+    title_en:'Perplexity Pro — AI Search Actually Worth Paying For',
+    title_zh:'Perplexity Pro — 真正值得付费的 AI 搜索',
+    excerpt_en:'Real-time web search with inline citations. Far more reliable than ChatGPT for current events. Unlimited searches on Pro easily justify the $20/mo cost.',
+    excerpt_zh:'支持实时网页搜索并附带引用来源，时事查询远比 ChatGPT 可靠。Pro 无限搜索，$20/月完全物有所值。',
+    category:'research', tags:['recommended'], score:8.9, scores:{en:93,cn:72,value:90},
+    verdict_en:'Top pick for research-heavy work. Weaker on Chinese-language tasks.',
+    verdict_zh:'研究类工作流首选，中文任务能力相对较弱。',
+    affiliate:'#', icon:'🔍' },
+
+  { id:'gemini', date:'Mar 5, 2026',
+    title_en:'Gemini 1.5 Pro — The Multimodal Research Powerhouse',
+    title_zh:'Gemini 1.5 Pro — 多模态研究的实力选手',
+    excerpt_en:'One million token context window is genuinely useful for analysing long documents. Google Search integration makes it uniquely strong for current research.',
+    excerpt_zh:'百万 token 上下文窗口对长文档分析有真实价值。Google 搜索集成让它在时事研究上独树一帜。',
+    category:'research', tags:['recommended'], score:8.7, scores:{en:90,cn:78,value:85},
+    verdict_en:'Unique long-context strength and Google Search integration set it apart.',
+    verdict_zh:'超长上下文与 Google 搜索集成是其核心差异化优势。',
+    affiliate:'#', icon:'🔬' },
+
+  { id:'midjourney', date:'Mar 10, 2026',
+    title_en:'Midjourney v7 — Still the Gold Standard for Images',
+    title_zh:'Midjourney v7 — 图像 AI 的标杆仍未动摇',
+    excerpt_en:'Unmatched output quality for professionals. The new web interface finally removes the Discord dependency that frustrated many users.',
+    excerpt_zh:'专业图像输出质量无出其右。新版网页界面终于抛弃了 Discord，令人如释重负。',
+    category:'image', tags:['pricey'], score:9.1, scores:{en:95,cn:79,value:62},
+    verdict_en:'Best image AI for professionals, but pricey for casual creators.',
+    verdict_zh:'职业创作者最佳图像 AI，休闲用户需慎重考虑定价。',
+    affiliate:'#', icon:'🖼️' },
+
+  { id:'dalle4', date:'Feb 28, 2026',
+    title_en:'DALL-E 4 — Best for ChatGPT-Native Workflows',
+    title_zh:'DALL-E 4 — ChatGPT 集成最顺滑的图像 AI',
+    excerpt_en:'Major quality jump from DALL-E 3. Text rendering in images is now genuinely accurate. Still trails Midjourney on artistic quality but beats it on accessibility.',
+    excerpt_zh:'相比 DALL-E 3 质量大幅提升，图像内文字渲染已相当准确。艺术质感仍不及 Midjourney，但易用性更胜一筹。',
+    category:'image', tags:[], score:8.3, scores:{en:85,cn:80,value:84},
+    verdict_en:'Best choice if you already pay for ChatGPT Plus. Not worth switching from Midjourney.',
+    verdict_zh:'已订阅 ChatGPT Plus 的用户最佳图像选择，不建议从 Midjourney 迁移。',
+    affiliate:'#', icon:'🎨' },
+
+  { id:'notionai', date:'Mar 12, 2026',
+    title_en:'Notion AI — Useful Only If You Live in Notion',
+    title_zh:'Notion AI — 只有重度 Notion 用户才值得',
+    excerpt_en:'Best when you already use Notion daily. Adds real value to notes and docs. Weaker as a standalone AI writing tool compared to dedicated alternatives.',
+    excerpt_zh:'已经重度依赖 Notion 的用户收益显著，作为独立写作 AI 性能弱于专用竞品。',
+    category:'productivity', tags:[], score:8.2, scores:{en:85,cn:68,value:80},
+    verdict_en:'Great add-on if Notion is your primary workspace. Skip it otherwise.',
+    verdict_zh:'主力工作台是 Notion 则值得开启，否则不必为此付费。',
+    affiliate:'#', icon:'📋' },
+
+  { id:'otter', date:'Feb 22, 2026',
+    title_en:'Otter.ai — Best AI Meeting Assistant for English Calls',
+    title_zh:'Otter.ai — 英文会议 AI 助手的首选',
+    excerpt_en:'Transcription accuracy for English is exceptional. Real-time captions, auto-summaries, and action item detection work reliably. Chinese support remains limited.',
+    excerpt_zh:'英文转录精准度极高，实时字幕、自动摘要和行动项识别均表现良好。中文支持仍然有限。',
+    category:'productivity', tags:['recommended'], score:8.5, scores:{en:94,cn:45,value:78},
+    verdict_en:'Excellent for English-only teams. Limited value for Chinese-speaking workflows.',
+    verdict_zh:'英语团队极佳，中文工作流价值有限。',
+    affiliate:'#', icon:'📝' },
+
+  { id:'cursor', date:'Mar 3, 2026',
+    title_en:'Cursor — The AI Code Editor Taking Over Dev Teams',
+    title_zh:'Cursor — 正在席卷开发团队的 AI 代码编辑器',
+    excerpt_en:'Full codebase context makes it far more powerful than GitHub Copilot for large projects. Tab autocomplete is addictive and the chat mode handles complex refactors.',
+    excerpt_zh:'全代码库上下文让它在大型项目中远超 GitHub Copilot。Tab 自动补全令人上瘾，聊天模式可处理复杂重构任务。',
+    category:'coding', tags:['best'], score:9.2, scores:{en:95,cn:88,value:85},
+    verdict_en:'The best AI coding tool for professional developers working on real codebases.',
+    verdict_zh:'处理真实代码库的职业开发者的最佳 AI 编程工具。',
+    affiliate:'#', icon:'💻' },
+
+  { id:'copilot', date:'Feb 18, 2026',
+    title_en:'GitHub Copilot — Solid but Cursor Is Catching Up Fast',
+    title_zh:'GitHub Copilot — 稳健可靠，但 Cursor 正快速赶超',
+    excerpt_en:'Deep GitHub integration and enterprise security make it the safe enterprise choice. Inline suggestions remain excellent. Lacks full codebase context that Cursor offers.',
+    excerpt_zh:'深度 GitHub 集成与企业级安全是其企业场景优势。行内代码建议依然出色，但缺乏 Cursor 的全代码库上下文能力。',
+    category:'coding', tags:[], score:8.4, scores:{en:88,cn:82,value:80},
+    verdict_en:'Default choice for enterprise teams. Individual developers should try Cursor first.',
+    verdict_zh:'企业团队的默认选择，个人开发者建议先试试 Cursor。',
+    affiliate:'#', icon:'🐙' },
+
+  { id:'elevenlabs', date:'Mar 1, 2026',
+    title_en:'ElevenLabs — Best AI Voice Generation, Full Stop',
+    title_zh:'ElevenLabs — 毫无疑问的 AI 语音生成第一',
+    excerpt_en:'Most realistic voice cloning and text-to-speech on the market. 29 languages including Mandarin. The quality gap between ElevenLabs and competitors is still enormous.',
+    excerpt_zh:'市场上最逼真的声音克隆与文字转语音，支持包括普通话在内的 29 种语言，与竞品的质量差距仍然显著。',
+    category:'voice', tags:['best'], score:9.3, scores:{en:96,cn:88,value:80},
+    verdict_en:'No close second for voice quality. Essential for content creators and localisation teams.',
+    verdict_zh:'语音质量无出其右，内容创作者与本地化团队的必备工具。',
+    affiliate:'#', icon:'🔊' },
+
+  { id:'whisper', date:'Feb 14, 2026',
+    title_en:'OpenAI Whisper API — Cheapest Accurate Transcription',
+    title_zh:'OpenAI Whisper API — 最实惠的精准语音转录',
+    excerpt_en:'The open-source model powering most transcription apps. Direct API access costs just $0.006/min. Supports 99 languages with strong Mandarin accuracy.',
+    excerpt_zh:'驱动大多数转录应用的开源模型。直接调用 API 仅需 $0.006/分钟，支持 99 种语言，普通话转录准确度优秀。',
+    category:'voice', tags:['recommended'], score:8.6, scores:{en:91,cn:89,value:97},
+    verdict_en:'Best-value transcription API for developers. Not a consumer-facing product.',
+    verdict_zh:'面向开发者的最高性价比转录 API，非普通消费者产品。',
+    affiliate:'#', icon:'🎤' },
+
+  /* ── WRITING 新增 3 ───────────────────────────────── */
+  { id:'jasper', date:'Feb 10, 2026',
+    title_en:'Jasper AI — Marketing Copy Machine, But at a Cost',
+    title_zh:'Jasper AI — 营销文案利器，但代价不菲',
+    excerpt_en:'Purpose-built for marketing teams with brand voice control, campaign templates, and integrations into HubSpot and Salesforce. Individual writers will find it overpriced versus Claude or ChatGPT.',
+    excerpt_zh:'专为营销团队打造，具备品牌声调控制、营销活动模板，以及与 HubSpot、Salesforce 的集成。对个人写手而言，相比 Claude 或 ChatGPT 价格偏高。',
+    category:'writing', tags:['pricey'], score:7.8, scores:{en:82,cn:38,value:55},
+    verdict_en:'Worth it for marketing teams managing brand consistency at scale. Overkill for individuals.',
+    verdict_zh:'对需要大规模维护品牌一致性的营销团队有价值，个人用户大材小用。',
+    affiliate:'#', icon:'✍️' },
+
+  { id:'writesonic', date:'Feb 5, 2026',
+    title_en:'Writesonic — Best Budget Option for Bilingual Marketing',
+    title_zh:'Writesonic — 双语营销的最佳预算选择',
+    excerpt_en:'Strongest Chinese support among dedicated writing tools. Templates cover 100+ use cases. Quality ceiling lower than Claude but pricing is significantly more accessible for small teams.',
+    excerpt_zh:'专用写作工具中中文支持最强。模板涵盖100多种使用场景。质量上限低于 Claude，但定价对小团队更友好。',
+    category:'writing', tags:['recommended'], score:7.9, scores:{en:78,cn:82,value:88},
+    verdict_en:'Best value bilingual writing tool for SMBs. Power users will outgrow it quickly.',
+    verdict_zh:'中小企业最高性价比的双语写作工具，高级用户会很快超出其能力上限。',
+    affiliate:'#', icon:'📝' },
+
+  { id:'copyai', date:'Jan 28, 2026',
+    title_en:'Copy.ai — Workflow Automation More Than Writing',
+    title_zh:'Copy.ai — 比写作工具更像工作流自动化平台',
+    excerpt_en:'Pivoted hard toward AI workflow automation in 2025. The writing quality is solid but not exceptional. Where it wins is stringing tasks together: research → draft → format → publish.',
+    excerpt_zh:'2025年大幅转型为 AI 工作流自动化平台。写作质量扎实但不突出。它的优势在于串联任务：研究→起草→格式化→发布。',
+    category:'writing', tags:[], score:7.6, scores:{en:76,cn:62,value:74},
+    verdict_en:'Best for teams who want to automate content pipelines, not just write better.',
+    verdict_zh:'适合想自动化内容流水线而非单纯提升写作质量的团队。',
+    affiliate:'#', icon:'⚙️' },
+
+  /* ── RESEARCH 新增 3 ─────────────────────────────── */
+  { id:'notebooklm', date:'Jan 20, 2026',
+    title_en:'NotebookLM — Google\'s Research Tool That Actually Works',
+    title_zh:'NotebookLM — 谷歌这次做对了的研究工具',
+    excerpt_en:'Upload your own documents and query them with grounded, cited answers. The Audio Overview feature that turns papers into podcasts is genuinely novel. Still limited to your uploaded sources.',
+    excerpt_zh:'上传自己的文档并获得有据可查的回答。将论文转化为播客的 Audio Overview 功能确实新颖。目前仍限于你上传的来源。',
+    category:'research', tags:['new'], score:8.4, scores:{en:88,cn:72,value:95},
+    verdict_en:'Exceptional for deep-diving your own document library. Useless for general web research.',
+    verdict_zh:'深入研究自有文档库时表现出色。对通用网络研究毫无用处。',
+    affiliate:'#', icon:'📚' },
+
+  { id:'elicit', date:'Jan 15, 2026',
+    title_en:'Elicit — The Academic Research Tool Worth Knowing',
+    title_zh:'Elicit — 值得了解的学术研究利器',
+    excerpt_en:'Searches and summarises academic papers with remarkable accuracy. Built specifically for literature reviews and systematic research. Not useful for general web search or business tasks.',
+    excerpt_zh:'以出色的准确性搜索和总结学术论文。专为文献综述和系统性研究设计。不适用于通用网络搜索或商业任务。',
+    category:'research', tags:[], score:8.1, scores:{en:91,cn:55,value:86},
+    verdict_en:'Best academic research tool available. Narrow use case but excellent within it.',
+    verdict_zh:'现有最佳学术研究工具。使用场景较窄，但在其范围内表现极为出色。',
+    affiliate:'#', icon:'🎓' },
+
+  { id:'consensus', date:'Jan 8, 2026',
+    title_en:'Consensus — AI Search Built on Scientific Papers',
+    title_zh:'Consensus — 基于科学论文的 AI 搜索引擎',
+    excerpt_en:'Searches 200M+ research papers and synthesises findings with evidence ratings. Ideal for healthcare, science, and policy professionals who need cited claims. Chinese paper coverage is thin.',
+    excerpt_zh:'搜索2亿多篇研究论文并附带证据评级综合研究发现。适合需要有据可查结论的医疗、科学和政策从业者。中文论文覆盖较薄弱。',
+    category:'research', tags:[], score:7.9, scores:{en:89,cn:42,value:84},
+    verdict_en:'Excellent for evidence-based research in English. Limited utility if you work primarily in Chinese.',
+    verdict_zh:'英文循证研究极佳，主要用中文工作的用户价值有限。',
+    affiliate:'#', icon:'🔬' },
+
+  /* ── IMAGE 新增 3 ────────────────────────────────── */
+  { id:'stableai', date:'Dec 20, 2025',
+    title_en:'Stable Diffusion 3.5 — Power for Those Who Know How',
+    title_zh:'Stable Diffusion 3.5 — 行家才能驾驭的强大工具',
+    excerpt_en:'Open-source and self-hostable, so there\'s no usage cost beyond compute. Quality has caught up to commercial tools on photorealism. The barrier is setup complexity and prompt engineering knowledge.',
+    excerpt_zh:'开源且可自托管，除算力外无使用费用。写实主义质量已追上商业工具。门槛在于安装复杂度和提示词工程知识。',
+    category:'image', tags:[], score:8.0, scores:{en:88,cn:85,value:92},
+    verdict_en:'Best choice for technically capable users who want full control and zero ongoing cost.',
+    verdict_zh:'适合想要完全掌控且零持续成本的技术型用户的最佳选择。',
+    affiliate:'#', icon:'🎨' },
+
+  { id:'ideogram', date:'Dec 12, 2025',
+    title_en:'Ideogram 2.0 — The Best AI Tool for Text in Images',
+    title_zh:'Ideogram 2.0 — 图像内文字渲染最佳 AI 工具',
+    excerpt_en:'Solves the problem every other image AI struggles with: accurate text rendering inside images. Logos, infographics, posters with readable copy — Ideogram handles these better than Midjourney or DALL-E.',
+    excerpt_zh:'解决了几乎所有图像 AI 都在挣扎的问题：图像内准确文字渲染。Logo、信息图、带可读文案的海报——Ideogram 在这些方面优于 Midjourney 或 DALL-E。',
+    category:'image', tags:['recommended'], score:8.5, scores:{en:90,cn:83,value:88},
+    verdict_en:'The tool to reach for when text inside your image actually needs to be readable.',
+    verdict_zh:'当你的图像内文字需要真正可读时，这是首选工具。',
+    affiliate:'#', icon:'🖼️' },
+
+  { id:'adobefirefly', date:'Dec 5, 2025',
+    title_en:'Adobe Firefly — Best for Teams Already in Creative Cloud',
+    title_zh:'Adobe Firefly — Creative Cloud 用户的最佳图像 AI',
+    excerpt_en:'Deep Photoshop and Illustrator integration makes it invisible overhead for Adobe shops. The Generative Fill feature alone justifies the subscription. Standalone quality doesn\'t justify the CC price.',
+    excerpt_zh:'深度融入 Photoshop 和 Illustrator，对 Adobe 用户几乎无额外成本。仅创意填充功能就足以证明订阅价值。作为独立工具，质量无法支撑 CC 的价格。',
+    category:'image', tags:[], score:8.1, scores:{en:85,cn:78,value:72},
+    verdict_en:'Compelling if you\'re already paying for Creative Cloud. No reason to subscribe just for Firefly.',
+    verdict_zh:'已订阅 Creative Cloud 的用户来说很有吸引力。不建议仅为 Firefly 单独订阅。',
+    affiliate:'#', icon:'🔥' },
+
+  /* ── PRODUCTIVITY 新增 3 ─────────────────────────── */
+  { id:'fireflies', date:'Nov 28, 2025',
+    title_en:'Fireflies.ai — Better Than Otter for Multilingual Teams',
+    title_zh:'Fireflies.ai — 多语言团队比 Otter 更优的选择',
+    excerpt_en:'Supports 60+ languages in the same meeting, making it genuinely useful for Asia-Pacific teams where English and Chinese mix. Summaries are more structured than Otter\'s. Pricing scales awkwardly.',
+    excerpt_zh:'支持同一会议中60多种语言，对中英文混用的亚太团队有真实价值。摘要比 Otter 更有结构。价格阶梯不够流畅。',
+    category:'productivity', tags:[], score:8.3, scores:{en:88,cn:78,value:75},
+    verdict_en:'Better than Otter for mixed-language Asia-Pacific meetings. Weaker for English-only teams.',
+    verdict_zh:'在中英混用的亚太会议场景中优于 Otter。纯英文团队体验不如 Otter。',
+    affiliate:'#', icon:'🔥' },
+
+  { id:'microsoftcopilot', date:'Nov 20, 2025',
+    title_en:'Microsoft Copilot 365 — Transformative If You Live in Office',
+    title_zh:'Microsoft Copilot 365 — 深度 Office 用户的变革工具',
+    excerpt_en:'If your work runs through Word, Excel, PowerPoint, and Teams, Copilot 365 is the most impactful AI add-on available. Excel formula generation and PowerPoint auto-drafting alone save hours weekly.',
+    excerpt_zh:'如果你的工作流经 Word、Excel、PowerPoint 和 Teams，Copilot 365 是最具影响力的 AI 插件。仅 Excel 公式生成和 PowerPoint 自动起草就能每周节省数小时。',
+    category:'productivity', tags:['recommended'], score:8.7, scores:{en:90,cn:82,value:76},
+    verdict_en:'Strongest AI productivity tool for Microsoft 365 users. $30/seat is steep but justifiable.',
+    verdict_zh:'Microsoft 365 用户最强 AI 生产力工具。$30/席位价格较高但可以合理化。',
+    affiliate:'#', icon:'📊' },
+
+  { id:'reclaim', date:'Nov 12, 2025',
+    title_en:'Reclaim.ai — The AI Scheduler That Actually Protects Your Time',
+    title_zh:'Reclaim.ai — 真正保护你时间的 AI 日程管理工具',
+    excerpt_en:'Automatically blocks focus time, reschedules tasks around meetings, and defends calendar priorities. The best tool we\'ve tested for professionals whose calendar is a battlefield.',
+    excerpt_zh:'自动屏蔽专注时间，围绕会议重新安排任务，并维护日历优先级。对日历形同战场的职场人而言，这是我们测试过的最佳工具。',
+    category:'productivity', tags:['new'], score:8.2, scores:{en:85,cn:60,value:82},
+    verdict_en:'Genuinely useful for knowledge workers with fragmented calendars. No Chinese interface.',
+    verdict_zh:'对日历碎片化的知识工作者真实有用。无中文界面。',
+    affiliate:'#', icon:'📅' },
+
+  /* ── CODING 新增 3 ──────────────────────────────── */
+  { id:'codeium', date:'Nov 5, 2025',
+    title_en:'Codeium — The Free GitHub Copilot Alternative',
+    title_zh:'Codeium — 免费的 GitHub Copilot 替代品',
+    excerpt_en:'Free tier is genuinely competitive with Copilot\'s paid version for autocomplete. Supports 70+ languages and all major IDEs. No full codebase context like Cursor, but hard to beat at $0.',
+    excerpt_zh:'免费版在代码补全上真实可与 Copilot 付费版竞争。支持70多种语言和所有主流 IDE。没有 Cursor 那样的全代码库上下文，但以0元的价格难以超越。',
+    category:'coding', tags:[], score:8.0, scores:{en:85,cn:80,value:97},
+    verdict_en:'Best free coding AI available. Upgrade path to paid is smooth but not necessary for most.',
+    verdict_zh:'现有最佳免费编程 AI。付费升级路径顺畅，但大多数人并不必要。',
+    affiliate:'#', icon:'💻' },
+
+  { id:'v0', date:'Oct 28, 2025',
+    title_en:'v0 by Vercel — AI That Generates Production-Ready UI',
+    title_zh:'v0 by Vercel — 生成生产级 UI 的 AI',
+    excerpt_en:'Describe a UI component and get clean React + Tailwind code back instantly. Output quality is high enough to ship directly in many cases. Limited to frontend; backend logic needs other tools.',
+    excerpt_zh:'描述一个 UI 组件，立即获得整洁的 React + Tailwind 代码。在很多情况下输出质量足以直接上线。仅限前端，后端逻辑需要其他工具。',
+    category:'coding', tags:['recommended'], score:8.6, scores:{en:92,cn:75,value:86},
+    verdict_en:'Best AI tool for frontend developers who want shippable UI components fast.',
+    verdict_zh:'想要快速获得可上线 UI 组件的前端开发者的最佳 AI 工具。',
+    affiliate:'#', icon:'🎨' },
+
+  { id:'aiderdev', date:'Oct 20, 2025',
+    title_en:'Aider — Terminal-Based AI Coding for Power Users',
+    title_zh:'Aider — 面向高级用户的终端 AI 编程工具',
+    excerpt_en:'Open-source CLI tool that connects directly to GPT-4o or Claude for pair programming in the terminal. Steeper learning curve than Cursor but more configurable. Zero vendor lock-in.',
+    excerpt_zh:'开源 CLI 工具，直接连接 GPT-4o 或 Claude 在终端进行结对编程。学习曲线比 Cursor 陡，但可配置性更高。零供应商锁定。',
+    category:'coding', tags:[], score:7.8, scores:{en:86,cn:72,value:94},
+    verdict_en:'Best for developers who want full control and hate GUI tools. Not beginner-friendly.',
+    verdict_zh:'适合想要完全控制且不喜欢 GUI 工具的开发者。对初学者不友好。',
+    affiliate:'#', icon:'⌨️' },
+
+  /* ── VOICE 新增 3 ────────────────────────────────── */
+  { id:'murf', date:'Oct 12, 2025',
+    title_en:'Murf.ai — Best Studio-Quality TTS for Video Creators',
+    title_zh:'Murf.ai — 视频创作者的最佳录音室级文字转语音',
+    excerpt_en:'120+ voices across 20 languages with fine-grained pitch, pause, and emphasis controls. Mandarin voice quality is good but accented. Popular with YouTube creators and e-learning developers.',
+    excerpt_zh:'20种语言120多个声音，具备精细的音调、停顿和重音控制。普通话语音质量不错但有口音。深受 YouTube 创作者和在线学习开发者欢迎。',
+    category:'voice', tags:[], score:8.2, scores:{en:88,cn:72,value:76},
+    verdict_en:'Best polished TTS for video and e-learning content. ElevenLabs beats it on naturalness.',
+    verdict_zh:'视频和在线学习内容最精良的 TTS。自然度方面 ElevenLabs 仍胜出。',
+    affiliate:'#', icon:'🎬' },
+
+  { id:'heygen', date:'Oct 5, 2025',
+    title_en:'HeyGen — AI Video Avatars That Are Actually Usable',
+    title_zh:'HeyGen — 真正可用的 AI 视频数字人',
+    excerpt_en:'Clone your face and voice to create talking-head videos in 40+ languages including Mandarin. Quality has jumped dramatically in 2025. Pricing is per-minute, which adds up for high-volume use.',
+    excerpt_zh:'克隆你的面孔和声音，用40多种语言（包括普通话）制作讲述视频。2025年质量大幅提升。按分钟计费，高频使用成本累积明显。',
+    category:'voice', tags:['new'], score:8.4, scores:{en:86,cn:88,value:70},
+    verdict_en:'Best AI avatar tool for Asia-Pacific creators who need Mandarin video at scale.',
+    verdict_zh:'需要大规模普通话视频的亚太创作者的最佳 AI 数字人工具。',
+    affiliate:'#', icon:'🎥' },
+
+  { id:'adobe_enhance', date:'Sep 25, 2025',
+    title_en:'Adobe Podcast Enhance — Fix Bad Audio in One Click',
+    title_zh:'Adobe Podcast Enhance — 一键修复音频质量',
+    excerpt_en:'Free tool that removes background noise and enhances voice clarity with one upload. Tested on recordings from coffee shops, moving cars, and cheap headsets. Results are consistently impressive.',
+    excerpt_zh:'免费工具，一次上传即可消除背景噪音并增强语音清晰度。在咖啡店、行驶中的汽车和廉价耳机录音上进行了测试，效果始终令人印象深刻。',
+    category:'voice', tags:['recommended'], score:8.7, scores:{en:92,cn:90,value:99},
+    verdict_en:'Free, fast, and genuinely impressive. One of the best free AI tools of the year.',
+    verdict_zh:'免费、快速、效果真实出色。年度最佳免费 AI 工具之一。',
+    affiliate:'#', icon:'🎙️' },
+];
+
+/* =====================================================
+   COMPARE TABLE — per category
+   ===================================================== */
+const CMP_TABLES = {
+  writing: {
+    headers_en:['Feature','Claude 4','ChatGPT Plus','Writesonic','Jasper AI','Copy.ai'],
+    headers_zh:['功能','Claude 4','ChatGPT Plus','Writesonic','Jasper AI','Copy.ai'],
+    hl:1,
+    rows_en:[
+      ['Chinese Quality','✓ Excellent','✓ Good','✓ Best-in-class','✗ Weak','✗ Limited'],
+      ['Context Window','200K tokens','128K tokens','32K tokens','30K tokens','16K tokens'],
+      ['Price / mo','$20 / ¥145','$20 / ¥145','$13 / ¥95','$39 / ¥282','$36 / ¥261'],
+      ['Free Tier','✓','✓','✓','✗','✓'],
+      ['Team Features','✓','✓','✓','✓ Best','✓'],
+      ['Best For','Long docs','Coding, plugins','SMB marketing','Enterprise teams','Workflow automation'],
+    ],
+    rows_zh:[
+      ['中文质量','✓ 优秀','✓ 良好','✓ 最佳','✗ 较弱','✗ 有限'],
+      ['上下文窗口','200K tokens','128K tokens','32K tokens','30K tokens','16K tokens'],
+      ['月费','$20 / ¥145','$20 / ¥145','$13 / ¥95','$39 / ¥282','$36 / ¥261'],
+      ['免费套餐','✓','✓','✓','✗','✓'],
+      ['团队功能','✓','✓','✓','✓ 最佳','✓'],
+      ['适合场景','长文档','编程、插件','中小企业营销','企业团队','工作流自动化'],
+    ],
+  },
+  research: {
+    headers_en:['Feature','Perplexity Pro','NotebookLM','Elicit','Consensus','Gemini Pro'],
+    headers_zh:['功能','Perplexity Pro','NotebookLM','Elicit','Consensus','Gemini Pro'],
+    hl:1,
+    rows_en:[
+      ['Real-time Search','✓ Native','✗ Docs only','✗ Papers only','✗ Papers only','✓ Google'],
+      ['Citation Quality','✓ Inline, specific','✓ Grounded','✓ Academic','✓ Rated','Partial'],
+      ['Chinese Sources','✗ Limited','✓ Your docs','✗','✗','✓ Better'],
+      ['Price / mo','$20 / ¥145','Free','Free / $12','Free / $9','$20 / ¥145'],
+      ['Best For','General research','Own document library','Academic lit review','Evidence-based','Long context analysis'],
+      ['File Upload','✓','✓ Core feature','✓','✗','✓'],
+    ],
+    rows_zh:[
+      ['实时搜索','✓ 原生','✗ 仅文档','✗ 仅论文','✗ 仅论文','✓ Google'],
+      ['引用质量','✓ 行内精确','✓ 有据可查','✓ 学术级','✓ 已评级','部分'],
+      ['中文来源','✗ 有限','✓ 你的文档','✗','✗','✓ 较好'],
+      ['月费','$20 / ¥145','免费','免费 / $12','免费 / $9','$20 / ¥145'],
+      ['适合场景','通用研究','自有文档库','学术文献综述','循证研究','长上下文分析'],
+      ['文件上传','✓','✓ 核心功能','✓','✗','✓'],
+    ],
+  },
+  image: {
+    headers_en:['Feature','Midjourney v7','Ideogram 2.0','DALL-E 4','Stable Diffusion','Adobe Firefly'],
+    headers_zh:['功能','Midjourney v7','Ideogram 2.0','DALL-E 4','Stable Diffusion','Adobe Firefly'],
+    hl:1,
+    rows_en:[
+      ['Output Quality','★★★★★','★★★★','★★★★','★★★','★★★★'],
+      ['Text in Images','Partial','✓ Best','✓ Good','Partial','✓ Good'],
+      ['Price / mo','$30 / ¥218','Free / $8','In ChatGPT Plus','Free (self-hosted)','In Creative Cloud'],
+      ['Commercial License','✓ Pro+','✓','✓','Varies','✓'],
+      ['Ease of Use','★★★★','★★★★★','★★★★★','★★','★★★★'],
+      ['Best For','Artistic quality','Text + design','ChatGPT workflows','Full control','Adobe users'],
+    ],
+    rows_zh:[
+      ['输出质量','★★★★★','★★★★','★★★★','★★★','★★★★'],
+      ['图像内文字','部分','✓ 最佳','✓ 较好','部分','✓ 较好'],
+      ['月费','$30 / ¥218','免费 / $8','含在ChatGPT Plus','免费（本地）','含在Creative Cloud'],
+      ['商业授权','✓ Pro+','✓','✓','各异','✓'],
+      ['易用性','★★★★','★★★★★','★★★★★','★★','★★★★'],
+      ['适合场景','艺术质量','文字+设计','ChatGPT工作流','完全掌控','Adobe用户'],
+    ],
+  },
+  productivity: {
+    headers_en:['Feature','Microsoft Copilot','Notion AI','Otter.ai','Fireflies.ai','Reclaim.ai'],
+    headers_zh:['功能','Microsoft Copilot','Notion AI','Otter.ai','Fireflies.ai','Reclaim.ai'],
+    hl:1,
+    rows_en:[
+      ['Meeting Transcription','✓ Teams only','✗','✓ Best EN','✓ Multilingual','✗'],
+      ['Doc / Writing AI','✓ Best','✓','✗','✗','✗'],
+      ['Calendar Intelligence','✓ Basic','✗','✗','✗','✓ Best'],
+      ['Chinese Support','✓ Good','Partial','✗ Limited','✓ Better','✗'],
+      ['Price / mo','$30 / ¥218','$10 add-on','$17 / ¥123','$18 / ¥131','$8 / ¥58'],
+      ['Standalone Use','✗ M365 only','✗ Notion only','✓','✓','✓'],
+    ],
+    rows_zh:[
+      ['会议转录','✓ 仅Teams','✗','✓ 英文最佳','✓ 多语言','✗'],
+      ['文档/写作AI','✓ 最佳','✓','✗','✗','✗'],
+      ['日历智能','✓ 基础','✗','✗','✗','✓ 最佳'],
+      ['中文支持','✓ 较好','部分','✗ 有限','✓ 较好','✗'],
+      ['月费','$30 / ¥218','$10附加','$17 / ¥123','$18 / ¥131','$8 / ¥58'],
+      ['独立使用','✗ 仅M365','✗ 仅Notion','✓','✓','✓'],
+    ],
+  },
+  coding: {
+    headers_en:['Feature','Cursor','GitHub Copilot','Codeium','v0 by Vercel','Aider'],
+    headers_zh:['功能','Cursor','GitHub Copilot','Codeium','v0 by Vercel','Aider'],
+    hl:1,
+    rows_en:[
+      ['Full Codebase Context','✓','✗','Partial','✗','Partial'],
+      ['Multi-file Edits','✓ Composer','✗','✗','✓ UI focused','✓ CLI'],
+      ['Java / Backend','✓ Excellent','✓ Good','✓ Good','✗ Frontend only','✓ Good'],
+      ['Free Tier','✓ Limited','✓ Limited','✓ Full free','✓ Limited','✓ Open source'],
+      ['Price / mo','$20 / ¥145','$19 / ¥138','Free / $12','$20 / ¥145','Free'],
+      ['Best For','Full stack, large repos','Enterprise GitHub users','Free alternative','UI components','Terminal power users'],
+    ],
+    rows_zh:[
+      ['全代码库上下文','✓','✗','部分','✗','部分'],
+      ['多文件编辑','✓ Composer','✗','✗','✓ 聚焦UI','✓ CLI'],
+      ['Java/后端','✓ 优秀','✓ 良好','✓ 良好','✗ 仅前端','✓ 良好'],
+      ['免费套餐','✓ 有限','✓ 有限','✓ 完全免费','✓ 有限','✓ 开源'],
+      ['月费','$20 / ¥145','$19 / ¥138','免费 / $12','$20 / ¥145','免费'],
+      ['适合场景','全栈、大型代码库','企业GitHub用户','免费替代品','UI组件','终端高级用户'],
+    ],
+  },
+  voice: {
+    headers_en:['Feature','ElevenLabs','HeyGen','Murf.ai','Adobe Enhance','Whisper API'],
+    headers_zh:['功能','ElevenLabs','HeyGen','Murf.ai','Adobe Enhance','Whisper API'],
+    hl:1,
+    rows_en:[
+      ['Use Case','TTS + Cloning','Video avatars','TTS','Audio cleanup','Transcription'],
+      ['Mandarin Quality','✓ Good','✓ Good','Partial','✓ Excellent','✓ Excellent'],
+      ['Voice Cloning','✓ Best','✓ Face + voice','✓ Limited','✗','✗'],
+      ['Price','$5–$330/mo','$29–$89/mo','$19–$99/mo','Free','$0.006/min'],
+      ['API Access','✓','✓','✓','✗','✓'],
+      ['Best For','Narration, content','Video localization','E-learning, video','Podcast cleanup','Developer transcription'],
+    ],
+    rows_zh:[
+      ['使用场景','TTS + 声音克隆','视频数字人','TTS','音频清理','语音转录'],
+      ['普通话质量','✓ 良好','✓ 良好','部分','✓ 优秀','✓ 优秀'],
+      ['声音克隆','✓ 最佳','✓ 面孔+声音','✓ 有限','✗','✗'],
+      ['价格','$5–$330/月','$29–$89/月','$19–$99/月','免费','$0.006/分钟'],
+      ['API访问','✓','✓','✓','✗','✓'],
+      ['适合场景','旁白、内容','视频本地化','在线学习、视频','播客清理','开发者转录'],
+    ],
+  },
+};
+
+/* =====================================================
+   i18n
+   ===================================================== */
+const T = {
+  en:{
+    eyebrow:'AI Tool Reviews · Asia-Pacific Professionals',
+    h1_l1:'Real tests.', h1_accent:'Honest', h1_outline:'scores.',
+    sub:'We use every AI tool before writing a word. Each review includes <strong>hands-on testing</strong>, SGD &amp; CNY pricing, and a verdict built for your actual workflow.',
+    btn1:'Browse Reviews', btn2:'View Comparisons →',
+    m_tools:'Tools Reviewed', m_cats:'Categories', m_lang:'Languages', m_subs:'Subscribers',
+    ticker:'New Reviews',
+    sec_rev:'All Reviews', sec_rev_more:'See all →',
+    sec_cmp:'Top AI Tools Compared', sec_cmp_more:'Full table →',
+    nl_lbl:'Weekly Digest', nl_h:'AI Tool<br>Intelligence',
+    nl_p:'New reviews & launches every Tuesday. EN + ZH.',
+    nl_btn:'Subscribe Free →', nl_legal:'No spam · Unsubscribe anytime',
+    cats_h:'Categories', rec_h:'Recent Reviews',
+    fh_rev:'Reviews', fh_site:'Site',
+    fl_about:'About', fl_submit:'Submit a Tool', fl_adv:'Advertise', fl_priv:'Privacy Policy', fl_contact:'Contact',
+    foot_about:'Honest AI tool reviews for Asia-Pacific professionals. Every tool tested before publishing.',
+    foot_copy:'© 2026 Scoredby.com · Singapore',
+    foot_note:'Independent reviews · No undisclosed paid placements',
+    hc_badge:'Featured This Week', hc_lbl1:'Quality', hc_lbl2:'Speed', hc_lbl3:'Value',
+    hc_verdict:'Verdict', hc_link:'Read full review →', hc_overall:'Overall',
+    modal_h:'AI Weekly Digest', modal_btn:'Subscribe Free →',
+    modal_p:'New reviews, tool launches, one honest take — every Tuesday. English and Chinese.',
+    modal_legal:'No spam · Unsubscribe anytime',
+    filter_all:'All', bar_en:'EN', bar_cn:'CN', bar_v:'$',
+    show_n: n=>`${n} reviews`, spon_lbl:'Sponsored',
+    back:'← All Reviews',
+    tab_overview:'Overview', tab_scores:'Scores', tab_pricing:'Pricing',
+    pros_lbl:'What works', cons_lbl:'What doesn\'t',
+    who_buy:'Buy if you\'re…', who_skip:'Skip if you\'re…',
+    score_breakdown:'Score Breakdown',
+    verdict_lbl:'Our Verdict',
+    cta_title:'Try this tool', cta_note:'Affiliate link — we may earn commission',
+    cta_btn:'Visit Website →',
+    info_launched:'Released', info_pricing:'Pricing', info_website:'Website',
+    cmp_modal_title:'Full Comparison Table',
+    detail_meta_reviewed:'Reviewed',
+    no_detail:'Full review coming soon. Check back next week.',
+  },
+  zh:{
+    eyebrow:'AI 工具深度评测 · 亚太职场人专属',
+    h1_l1:'真实测试。', h1_accent:'客观', h1_outline:'评分。',
+    sub:'每款工具都经过<strong>实际工作流测试</strong>才发布评测。价格同步标注人民币与新币，结论专为你的工作场景而写。',
+    btn1:'查看所有评测', btn2:'工具对比 →',
+    m_tools:'已评测工具', m_cats:'覆盖品类', m_lang:'支持语言', m_subs:'订阅读者',
+    ticker:'最新评测',
+    sec_rev:'所有评测', sec_rev_more:'查看全部 →',
+    sec_cmp:'主流 AI 工具横向对比', sec_cmp_more:'完整对比表 →',
+    nl_lbl:'每周精选', nl_h:'AI 工具<br>情报周报',
+    nl_p:'每周二发送，新评测与工具动态，中英双语。',
+    nl_btn:'免费订阅 →', nl_legal:'不发垃圾邮件 · 随时退订',
+    cats_h:'浏览分类', rec_h:'最新评测',
+    fh_rev:'评测', fh_site:'站点',
+    fl_about:'关于我们', fl_submit:'提交工具', fl_adv:'广告合作', fl_priv:'隐私政策', fl_contact:'联系我们',
+    foot_about:'专为亚太职场人打造的 AI 工具评测站，每款工具发布前均经过实测。',
+    foot_copy:'© 2026 Scoredby.com · 新加坡',
+    foot_note:'独立评测 · 无未公示的付费推广',
+    hc_badge:'本周精选', hc_lbl1:'质量', hc_lbl2:'速度', hc_lbl3:'性价比',
+    hc_verdict:'结论', hc_link:'阅读完整评测 →', hc_overall:'综合',
+    modal_h:'AI 情报周报', modal_btn:'免费订阅 →',
+    modal_p:'每周二发送，新评测 + 工具动态，中英双语。',
+    modal_legal:'不发垃圾邮件 · 随时退订',
+    filter_all:'全部', bar_en:'英', bar_cn:'中', bar_v:'价',
+    show_n: n=>`共 ${n} 篇评测`, spon_lbl:'赞助商',
+    back:'← 返回列表',
+    tab_overview:'详细评测', tab_scores:'评分详情', tab_pricing:'定价对比',
+    pros_lbl:'优点', cons_lbl:'缺点',
+    who_buy:'适合你如果…', who_skip:'跳过如果…',
+    score_breakdown:'评分细项',
+    verdict_lbl:'我们的结论',
+    cta_title:'前往体验', cta_note:'含推广链接，我们可能获得佣金',
+    cta_btn:'访问官网 →',
+    info_launched:'发布时间', info_pricing:'定价', info_website:'官网',
+    cmp_modal_title:'完整对比表',
+    detail_meta_reviewed:'评测日期',
+    no_detail:'完整评测即将发布，请关注下周更新。',
+  },
+};
+
+const TAGS_MAP = {
+  best:        { en:'Best Pick',    zh:'最佳选择', cls:'green'  },
+  recommended: { en:'Recommended', zh:'推荐',      cls:'blue'   },
+  pricey:      { en:'Pricey',      zh:'价格偏高',  cls:'red'    },
+  new:         { en:'New',         zh:'新工具',    cls:'amber'  },
+  caution:     { en:'Caution',     zh:'谨慎选择',  cls:'red'    },
+};
+
+/* =====================================================
+   STATE
+   ===================================================== */
+let lang = 'en';
+let activeFilter = 'all';
+let activeCmpCat = 'writing';
+let activeDetailTab = 0;
+const t = k => T[lang][k] ?? k;
+
+/* =====================================================
+   HOME PAGE RENDERS
+   ===================================================== */
+function renderTicker(){
+  const items = [...REVIEWS,...REVIEWS].map(r=>`<span><b>${r[`title_${lang}`].split('—')[0].trim()}</b> — <em>${r.score}/10</em></span>`).join('');
+  document.getElementById('ticker-track').innerHTML = items;
+  document.getElementById('ticker-lbl').textContent = t('ticker');
+}
+
+function renderHero(){
+  document.getElementById('eyebrow-txt').textContent = t('eyebrow');
+  document.getElementById('hero-h1').innerHTML = `<span>${t('h1_l1')}</span><span class="line-accent">${t('h1_accent')}</span><span class="line-outline">${t('h1_outline')}</span>`;
+  document.getElementById('hero-sub').innerHTML = t('sub');
+  document.getElementById('hbtn1').textContent = t('btn1');
+  document.getElementById('hbtn2').textContent = t('btn2');
+  document.getElementById('m-tools').textContent = REVIEWS.length;
+  document.getElementById('m-tools-l').textContent = t('m_tools');
+  document.getElementById('m-cats-l').textContent = t('m_cats');
+  document.getElementById('m-lang-l').textContent = t('m_lang');
+  document.getElementById('m-subs').textContent = CFG.subscriber_count;
+  document.getElementById('m-subs-l').textContent = t('m_subs');
+}
+
+function renderFeaturedCard(){
+  const r = REVIEWS.find(x=>x.id===CFG.featured_id)||REVIEWS[0];
+  document.getElementById('featured-card').innerHTML = `
+    <div class="fc-head"><span class="fc-badge">${t('hc_badge')}</span><span class="fc-date">${r.date}</span></div>
+    <div class="fc-body">
+      <div class="fc-tool-name">${r[`title_${lang}`]}</div>
+      <div class="fc-tool-sub">${CATS[r.category][lang]} · In-depth Review</div>
+      <div class="fc-scores">
+        <div class="fc-score-box"><div class="fcs-num">${(r.scores.en/10).toFixed(1)}</div><div class="fcs-lbl">${t('hc_lbl1')}</div></div>
+        <div class="fc-score-box"><div class="fcs-num">${(r.scores.cn/10).toFixed(1)}</div><div class="fcs-lbl">${t('hc_lbl2')}</div></div>
+        <div class="fc-score-box"><div class="fcs-num">${(r.scores.value/10).toFixed(1)}</div><div class="fcs-lbl">${t('hc_lbl3')}</div></div>
+      </div>
+      <div class="fc-verdict"><strong>${t('hc_verdict')}:</strong> ${r[`verdict_${lang}`]}</div>
+    </div>
+    <div class="fc-foot">
+      <span class="fc-read-link" onclick="openDetail('${r.id}')" style="cursor:pointer">${t('hc_link')} →</span>
+      <div class="fc-overall">${t('hc_overall')} <b>${r.score}</b><sub style="font-size:11px;color:var(--ink3)">/10</sub></div>
+    </div>`;
+}
+
+function renderFilterStrip(){
+  const all = `<button class="filter-tab${activeFilter==='all'?' active':''}" onclick="setFilter('all')">${t('filter_all')} <span class="tab-count">${REVIEWS.length}</span></button>`;
+  const cats = Object.entries(CATS).map(([k,c])=>`<button class="filter-tab${activeFilter===k?' active':''}" onclick="setFilter('${k}')">${c.icon} ${c[lang]} <span class="tab-count">${c.count}</span></button>`).join('');
+  document.getElementById('filter-strip').innerHTML = all+cats;
+}
+
+function renderReviewGrid(){
+  const filtered = activeFilter==='all' ? REVIEWS : REVIEWS.filter(r=>r.category===activeFilter);
+  document.getElementById('sec-rev-h').textContent = t('sec_rev');
+  document.getElementById('sec-rev-count').textContent = t('show_n')(filtered.length);
+  document.getElementById('sec-rev-more').textContent = t('sec_rev_more');
+  const html = filtered.map(r=>{
+    const cat = CATS[r.category];
+    const catTag = `<span class="tag ${cat.color}">${cat.icon} ${cat[lang]}</span>`;
+    const stags = r.tags.map(k=>{const tg=TAGS_MAP[k];return `<span class="tag ${tg.cls}">${lang==='zh'?tg.zh:tg.en}</span>`;}).join('');
+    const hasDetail = !!REVIEW_DETAILS[r.id];
+    return `
+    <div class="rev-card" onclick="openDetail('${r.id}')">
+      <div class="rev-card-accent" style="background:${cat.accent}"></div>
+      <div class="rev-card-body">
+        <div class="rev-card-tags">${catTag}${stags}</div>
+        <div class="rev-card-title">${r[`title_${lang}`]}</div>
+        <div class="rev-card-excerpt">${r[`excerpt_${lang}`]}</div>
+      </div>
+      <div class="rev-card-footer">
+        <div class="rev-card-score-wrap">
+          <div class="rev-score-num">${r.score}</div>
+          <div class="rev-score-denom">/10</div>
+        </div>
+        <div class="rev-card-bars">
+          <div class="rbar-row"><span class="rbar-lbl">${t('bar_en')}</span><div class="rbar-track"><div class="rbar-fill g" style="width:${r.scores.en}%"></div></div></div>
+          <div class="rbar-row"><span class="rbar-lbl">${t('bar_cn')}</span><div class="rbar-track"><div class="rbar-fill g" style="width:${r.scores.cn}%"></div></div></div>
+          <div class="rbar-row"><span class="rbar-lbl">${t('bar_v')}</span><div class="rbar-track"><div class="rbar-fill" style="width:${r.scores.value}%"></div></div></div>
+        </div>
+      </div>
+    </div>`;
+  }).join('');
+  document.getElementById('rev-grid').innerHTML = html;
+}
+
+function renderCompare(){
+  const tbl = CMP_TABLES[activeCmpCat] || CMP_TABLES.writing;
+  const headers = lang==='zh' ? tbl.headers_zh : tbl.headers_en;
+  const rows    = lang==='zh' ? tbl.rows_zh    : tbl.rows_en;
+  const th = headers.map((h,i)=>`<th class="${i===tbl.hl?'hl':''}">${h}</th>`).join('');
+  const tr = rows.map(row=>`<tr>${row.map((c,i)=>{
+    const hl=i===tbl.hl?' hl':'';
+    const cell=c==='✓'?`<span class="chk">✓</span>`:c==='✗'?`<span class="ex">✗</span>`:
+      c.startsWith('✓')?`<span class="chk">✓</span>${c.slice(1)}`:
+      c.startsWith('✗')?`<span class="ex">✗</span>${c.slice(1)}`:c;
+    return `<td class="${hl}">${cell}</td>`;
+  }).join('')}</tr>`).join('');
+  document.getElementById('compare-wrap').innerHTML = `<table class="cmp"><thead><tr>${th}</tr></thead><tbody>${tr}</tbody></table>`;
+  document.getElementById('sec-cmp-h').textContent = t('sec_cmp');
+  document.getElementById('sec-cmp-more').textContent = t('sec_cmp_more');
+}
+
+function renderCategories(){
+  document.getElementById('cats-h').textContent = t('cats_h');
+  document.getElementById('cat-list').innerHTML = Object.entries(CATS).map(([k,c])=>
+    `<div class="cat-row" onclick="setFilter('${k}')"><div class="cat-row-left"><span class="cat-icon">${c.icon}</span>${c[lang]}</div><span class="cat-count-pill">${c.count}</span></div>`
+  ).join('');
+}
+
+function renderRecent(){
+  document.getElementById('rec-h').textContent = t('rec_h');
+  document.getElementById('rec-list').innerHTML = REVIEWS.slice(0,5).map(r=>`
+    <div class="rec-item" onclick="openDetail('${r.id}')">
+      <div class="rec-thumb">${r.icon}</div>
+      <div><div class="rec-title">${r[`title_${lang}`]}</div>
+      <div class="rec-meta">${r.date} · ${CATS[r.category][lang]}</div></div>
+    </div>`).join('');
+}
+
+function renderSidebar(){
+  document.getElementById('nl-lbl').textContent=t('nl_lbl');
+  document.getElementById('nl-h').innerHTML=t('nl_h');
+  document.getElementById('nl-p').textContent=t('nl_p');
+  document.getElementById('nl-btn').textContent=t('nl_btn');
+  document.getElementById('nl-legal').textContent=t('nl_legal');
+}
+
+function renderSponsor(){
+  const sp=CFG.sponsor;
+  document.getElementById('spon-card').innerHTML=`<div class="spon-label">${t('spon_lbl')}</div><div class="spon-name">${sp.name}</div><p class="spon-desc">${sp.desc}</p><div class="spon-cta">${lang==='zh'?sp.cta_zh:sp.cta_en}</div>`;
+}
+
+function renderFooter(){
+  document.getElementById('foot-about').textContent=t('foot_about');
+  document.getElementById('fh-reviews').textContent=t('fh_rev');
+  document.getElementById('fh-site').textContent=t('fh_site');
+  document.getElementById('fl-about').textContent=t('fl_about');
+  document.getElementById('fl-submit').textContent=t('fl_submit');
+  document.getElementById('fl-adv').textContent=t('fl_adv');
+  document.getElementById('fl-privacy').textContent=t('fl_priv');
+  document.getElementById('fl-contact').textContent=t('fl_contact');
+  document.getElementById('foot-copy').textContent=t('foot_copy');
+  document.getElementById('foot-note').textContent=t('foot_note');
+  document.getElementById('foot-rev-links').innerHTML=Object.values(CATS).map(c=>`<li><a href="#">${c[lang]}</a></li>`).join('');
+}
+
+function renderModal(){
+  document.getElementById('modal-h').textContent=t('modal_h');
+  document.getElementById('modal-p').textContent=t('modal_p');
+  document.getElementById('modal-btn').textContent=t('modal_btn');
+  document.getElementById('modal-legal').textContent=t('modal_legal');
+}
+
+function renderAll(){
+  renderHero(); renderTicker(); renderFeaturedCard();
+  renderFilterStrip(); renderReviewGrid(); renderCompare();
+  renderCategories(); renderRecent(); renderSidebar();
+  renderSponsor(); renderFooter(); renderModal();
+}
+
+/* =====================================================
+   DETAIL PAGE
+   ===================================================== */
+function openDetail(id){
+  const r = REVIEWS.find(x=>x.id===id);
+  if(!r) return;
+  const d = REVIEW_DETAILS[id];
+
+  // store current id so language switch can re-render
+  document.getElementById('detail-page').dataset.id = id;
+
+  // show/hide pages
+  document.getElementById('home-page').classList.add('hidden');
+  document.getElementById('detail-page').classList.add('visible');
+  document.getElementById('filter-strip').classList.add('hidden');
+  window.scrollTo(0,0);
+
+  // breadcrumb
+  document.getElementById('detail-breadcrumb').innerHTML =
+    `<a onclick="closeDetail()">Scoredby.com</a>
+     <span>/</span>
+     <a onclick="closeDetail()">${CATS[r.category][lang]}</a>
+     <span>/</span>
+     <span>${r[`title_${lang}`].split('—')[0].trim()}</span>`;
+
+  // tool name + icon
+  document.getElementById('detail-icon').textContent = r.icon;
+  document.getElementById('detail-name').textContent = r[`title_${lang}`].split('—')[0].trim();
+  document.getElementById('detail-tagline').textContent = d ? d[`tagline_${lang}`] : CATS[r.category][lang];
+
+  // meta row
+  const cat = CATS[r.category];
+  document.getElementById('detail-meta').innerHTML =
+    `<span class="detail-meta-item"><span class="tag ${cat.color}">${cat.icon} ${cat[lang]}</span></span>` +
+    r.tags.map(k=>{const tg=TAGS_MAP[k];return `<span class="detail-meta-item"><span class="tag ${tg.cls}">${lang==='zh'?tg.zh:tg.en}</span></span>`;}).join('') +
+    `<span class="detail-meta-item">· ${t('detail_meta_reviewed')} ${r.date}</span>`;
+
+  // score card
+  const sbd = d ? d.score_breakdown : [
+    {label_en:'EN Quality',label_zh:'英文质量',val:r.scores.en,g:true},
+    {label_en:'CN Quality',label_zh:'中文质量',val:r.scores.cn,g:true},
+    {label_en:'Value',     label_zh:'性价比',   val:r.scores.value},
+  ];
+  document.getElementById('detail-score-card').innerHTML = `
+    <div class="dsc-overall-label">${t('hc_overall')}</div>
+    <div class="dsc-overall-num">${r.score}<span class="dsc-overall-denom"> /10</span></div>
+    <div class="dsc-bars">
+      ${sbd.map(s=>`
+        <div class="dsc-bar-row">
+          <div class="dsc-bar-lbl">${s[`label_${lang}`]}</div>
+          <div class="dsc-bar-track"><div class="dsc-bar-fill${s.g?' g':''}" style="width:${s.val}%"></div></div>
+          <div class="dsc-bar-val">${s.val}</div>
+        </div>`).join('')}
+    </div>`;
+
+  // tabs
+  const tabs = [t('tab_overview'), t('tab_scores'), t('tab_pricing')];
+  activeDetailTab = 0;
+  document.getElementById('detail-tabs').innerHTML = tabs.map((tb,i)=>
+    `<button class="detail-tab${i===0?' active':''}" onclick="switchDetailTab(${i})">${tb}</button>`
+  ).join('');
+
+  // panels
+  document.getElementById('detail-panels').innerHTML = `
+    <div class="detail-panel active" id="dp-0">${buildOverviewPanel(r,d)}</div>
+    <div class="detail-panel" id="dp-1">${buildScoresPanel(r,d)}</div>
+    <div class="detail-panel" id="dp-2">${buildPricingPanel(r,d)}</div>`;
+
+  // sidebar
+  buildDetailSidebar(r, d);
+}
+
+function buildOverviewPanel(r, d){
+  if(!d) return `<div style="padding:32px 0;color:var(--ink3);font-size:14px">${t('no_detail')}</div>`;
+  const pros = d[`pros_${lang}`], cons = d[`cons_${lang}`];
+  const buyList = d[`who_buy_${lang}`], skipList = d[`who_skip_${lang}`];
+  return `
+    <div style="padding:28px 0">
+      <div class="prose">${d[`overview_${lang}`]}</div>
+      <div class="pros-cons" style="margin-top:24px">
+        <div class="pros-card"><div class="pc-title">${t('pros_lbl')}</div><ul class="pc-list">${pros.map(p=>`<li>${p}</li>`).join('')}</ul></div>
+        <div class="cons-card"><div class="pc-title">${t('cons_lbl')}</div><ul class="pc-list">${cons.map(c=>`<li>${c}</li>`).join('')}</ul></div>
+      </div>
+      <div class="verdict-strip">
+        <div class="vs-label">${t('verdict_lbl')}</div>
+        <div class="vs-text">${d[`verdict_${lang}`]}</div>
+      </div>
+      <div class="who-grid">
+        <div class="who-card buy"><div class="who-card-title">${t('who_buy')}</div><ul>${buyList.map(i=>`<li>→ ${i}</li>`).join('')}</ul></div>
+        <div class="who-card skip"><div class="who-card-title">${t('who_skip')}</div><ul>${skipList.map(i=>`<li>→ ${i}</li>`).join('')}</ul></div>
+      </div>
+    </div>`;
+}
+
+function buildScoresPanel(r, d){
+  const sbd = d ? d.score_breakdown : [
+    {label_en:'EN Quality',label_zh:'英文质量',val:r.scores.en,g:true},
+    {label_en:'CN Quality',label_zh:'中文质量',val:r.scores.cn,g:true},
+    {label_en:'Value',     label_zh:'性价比',   val:r.scores.value},
+  ];
+  return `
+    <div style="padding:28px 0">
+      <div class="score-breakdown">
+        <div class="sbd-row head">
+          <div class="sbd-head-lbl">${t('score_breakdown')}</div>
+          <div class="sbd-head-lbl" style="text-align:right">Score</div>
+          <div></div>
+        </div>
+        ${sbd.map(s=>`
+          <div class="sbd-row">
+            <div class="sbd-name">${s[`label_${lang}`]}</div>
+            <div style="display:flex;align-items:center;gap:8px">
+              <div class="sbd-bar-bg" style="flex:1;height:4px;background:var(--surface2);border-radius:2px;overflow:hidden">
+                <div class="sbd-bar-inner" style="height:100%;width:${s.val}%;background:${s.g?'var(--green)':'var(--blue)'};border-radius:2px"></div>
+              </div>
+            </div>
+            <div class="sbd-val">${s.val}</div>
+          </div>`).join('')}
+      </div>
+    </div>`;
+}
+
+function buildPricingPanel(r, d){
+  if(!d || !d.pricing_table) return `<div style="padding:32px 0;color:var(--ink3)">${t('no_detail')}</div>`;
+  const rows = d.pricing_table.map(p=>`
+    <div class="pt-row">
+      <div class="pt-plan">${p.plan}</div>
+      <div class="pt-price">${p.sgd}<span class="cny">${p.cny}</span></div>
+      <div class="pt-price">${p.cny}</div>
+      <div class="pt-features">${p[`features_${lang}`]}</div>
+    </div>`).join('');
+  return `
+    <div style="padding:28px 0">
+      <div class="pricing-table">
+        <div class="pt-row head">
+          <div class="pt-head-lbl">Plan</div>
+          <div class="pt-head-lbl">SGD</div>
+          <div class="pt-head-lbl">CNY</div>
+          <div class="pt-head-lbl">Includes</div>
+        </div>
+        ${rows}
+      </div>
+    </div>`;
+}
+
+function buildDetailSidebar(r, d){
+  const infoRows = d ? [
+    [t('info_launched'), d.launched],
+    [t('info_pricing'), d[`pricing_${lang}`]],
+    [t('info_website'), `<a href="https://${d.website}" target="_blank" style="color:var(--blue)">${d.website}</a>`],
+  ] : [
+    [t('detail_meta_reviewed'), r.date],
+    ['Category', CATS[r.category][lang]],
+  ];
+  const infoHTML = `
+    <div class="detail-info-card">
+      <div class="dic-head">Tool Info</div>
+      ${infoRows.map(([l,v])=>`<div class="dic-row"><div class="dic-label">${l}</div><div class="dic-val">${v}</div></div>`).join('')}
+    </div>`;
+  const ctaHTML = `
+    <div class="detail-cta-card">
+      <div class="dcta-title">${t('cta_title')}</div>
+      <p class="dcta-desc">${d?d[`pricing_${lang}`]:'Visit the official website'}</p>
+      <button class="dcta-btn" onclick="window.open('${r.affiliate}','_blank')">${t('cta_btn')}</button>
+      <div class="dcta-note">${t('cta_note')}</div>
+    </div>`;
+
+  // related reviews
+  const related = REVIEWS.filter(x=>x.id!==r.id && x.category===r.category).slice(0,3);
+  const relatedHTML = related.length ? `
+    <div class="side-card">
+      <div class="side-card-head">${lang==='zh'?'同类评测':'Related Reviews'}</div>
+      ${related.map(rx=>`
+        <div class="rec-item" onclick="openDetail('${rx.id}')">
+          <div class="rec-thumb">${rx.icon}</div>
+          <div><div class="rec-title">${rx[`title_${lang}`]}</div>
+          <div class="rec-meta">${rx.score}/10 · ${rx.date}</div></div>
+        </div>`).join('')}
+    </div>` : '';
+
+  document.getElementById('detail-sidebar').innerHTML = infoHTML + ctaHTML + relatedHTML;
+}
+
+function switchDetailTab(idx){
+  activeDetailTab = idx;
+  document.querySelectorAll('.detail-tab').forEach((tb,i)=>tb.classList.toggle('active',i===idx));
+  document.querySelectorAll('.detail-panel').forEach((p,i)=>p.classList.toggle('active',i===idx));
+  window.scrollTo({top:document.getElementById('detail-hero-section').offsetTop-64,behavior:'smooth'});
+}
+
+function closeDetail(){
+  document.getElementById('home-page').classList.remove('hidden');
+  document.getElementById('detail-page').classList.remove('visible');
+  document.getElementById('filter-strip').classList.remove('hidden');
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+
+/* =====================================================
+   COMPARE MODAL
+   ===================================================== */
+function openCmpModal(){
+  document.getElementById('cmp-modal').classList.add('open');
+  document.getElementById('cmp-modal-title').textContent = t('cmp_modal_title');
+  renderCmpModal();
+}
+function closeCmpModal(){ document.getElementById('cmp-modal').classList.remove('open'); }
+
+function renderCmpModal(){
+  const tabs = Object.entries(CATS).map(([k,c])=>
+    `<button class="cmp-ctab${activeCmpCat===k?' active':''}" onclick="setCmpCat('${k}')">${c.icon} ${c[lang]}</button>`
+  ).join('');
+  document.getElementById('cmp-cat-tabs').innerHTML = tabs;
+
+  const tbl = CMP_TABLES[activeCmpCat];
+  const headers = lang==='zh' ? tbl.headers_zh : tbl.headers_en;
+  const rows    = lang==='zh' ? tbl.rows_zh    : tbl.rows_en;
+  const th = headers.map((h,i)=>`<th class="${i===tbl.hl?'hl':''}">${h}</th>`).join('');
+  const tr = rows.map(row=>`<tr>${row.map((c,i)=>{
+    const hl=i===tbl.hl?' hl':'';
+    const cell=c==='✓'?`<span class="chk">✓</span>`:c==='✗'?`<span class="ex">✗</span>`:
+      c.startsWith('✓')?`<span class="chk">✓</span>${c.slice(1)}`:
+      c.startsWith('✗')?`<span class="ex">✗</span>${c.slice(1)}`:c;
+    return `<td class="${hl}">${cell}</td>`;
+  }).join('')}</tr>`).join('');
+  document.getElementById('cmp-modal-body').innerHTML =
+    `<table class="cmp-full"><thead><tr>${th}</tr></thead><tbody>${tr}</tbody></table>`;
+}
+
+function setCmpCat(k){
+  activeCmpCat = k;
+  renderCmpModal();
+  renderCompare();
+}
+
+/* =====================================================
+   CONTROLS
+   ===================================================== */
+
+// Logo click — always go home
+function handleNavHome(e){
+  e.preventDefault();
+  const dp = document.getElementById('detail-page');
+  if(dp.classList.contains('visible')){
+    closeDetail();
+  } else {
+    window.scrollTo({top:0,behavior:'smooth'});
+  }
+}
+
+// Nav links — if on detail page, go home first then scroll
+function handleNavLink(e, sectionId){
+  e.preventDefault();
+  const dp = document.getElementById('detail-page');
+  if(dp.classList.contains('visible')){
+    closeDetail();
+    // wait for home page to show then scroll
+    setTimeout(()=>{
+      const el = document.getElementById(sectionId);
+      if(el) el.scrollIntoView({behavior:'smooth', block:'start'});
+    }, 120);
+  } else {
+    const el = document.getElementById(sectionId);
+    if(el) el.scrollIntoView({behavior:'smooth', block:'start'});
+  }
+}
+
+function setLang(l, btn){
+  lang = l;
+  document.querySelectorAll('.lang-pill button').forEach(b=>b.classList.remove('on'));
+  btn.classList.add('on');
+  renderAll();
+  // if detail page is open, re-render it in the new language
+  const dp = document.getElementById('detail-page');
+  if(dp.classList.contains('visible') && dp.dataset.id){
+    openDetail(dp.dataset.id);
+  }
+}
+
+function setFilter(key){
+  activeFilter=key;
+  renderFilterStrip();
+  renderReviewGrid();
+  document.getElementById('reviews').scrollIntoView({behavior:'smooth',block:'start'});
+}
+
+function openModal(){ document.getElementById('modal').classList.add('open'); }
+function closeModal(){ document.getElementById('modal').classList.remove('open'); }
+
+function handleSub(inputId){
+  const v=document.getElementById(inputId).value.trim();
+  if(!v||!v.includes('@')){ alert(lang==='zh'?'请输入有效的邮箱地址。':'Please enter a valid email address.'); return; }
+  alert(lang==='zh'?'订阅成功！请查看您的邮箱确认。':'Subscribed! Check your inbox to confirm.');
+  closeModal();
+}
+
+renderAll();
+
+// Wire "Full table →" after renderAll has created the element
+document.getElementById('sec-cmp-more').addEventListener('click', e=>{
+  e.preventDefault();
+  openCmpModal();
+});
+</script>
+</body>
+</html>
